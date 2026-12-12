@@ -1,5 +1,5 @@
 window.PACK_DATA = {
-  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.3.0/TechColonies-Mega-1.21.1-Prism.zip",
+  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.4.0/TechColonies-Mega-1.21.1-Prism.zip",
   "mods": [
     {
       "slug": "minecolonies",
@@ -1289,6 +1289,78 @@ window.PACK_DATA = {
       "url": "https://modrinth.com/mod/wireless-chargers",
       "gallery": [],
       "source": "modrinth"
+    },
+    {
+      "slug": "ad-astra",
+      "name": "Ad Astra",
+      "category": "tech",
+      "tag": "Космос и планеты",
+      "short": "Ракеты 1–4 тиров, Луна, Марс, Венера, Меркурий, Глацио, орбитальные станции, луноходы и скафандры.",
+      "details": "Полноценная космическая программа: переработка нефти в топливо, верстак NASA, системы жизнеобеспечения с кислородом, низкая гравитация, новые космические металлы (Деш, Острум, Калорит) и реактивный скафандр Jet Suit.",
+      "tips": [
+        "Перед первым полётом обязательно заправь скафандр кислородом и возьми запасную стартовую площадку на обратный путь."
+      ],
+      "icon": "https://cdn.modrinth.com/data/3ufwT9JF/2e903114b7d89b5e1adc7e15dcfd1ba7a1c59505_96.webp",
+      "url": "https://modrinth.com/mod/ad-astra",
+      "gallery": [
+        "https://cdn.modrinth.com/data/3ufwT9JF/images/608c0354187296edf5d6008282302cf44568068a_350.webp",
+        "https://cdn.modrinth.com/data/3ufwT9JF/images/75c397fb852024a673bc594d7c21965d80d0a3ec_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "ad-astra-giselle-addon",
+      "name": "Ad-Astra: Giselle Addon",
+      "category": "addons",
+      "tag": "Аддон Ad Astra",
+      "short": "Модуль дыхания в космосе для MekaSuit, автоматический верстак NASA, автозаправщик топлива и баллоны O2.",
+      "details": "Связывает Ad Astra с Mekanism и AE2: можно летать в космос прямо в своём MekaSuit, заправлять ракету автоматически через Fuel Loader и подключать верстак NASA к автокрафту.",
+      "tips": [
+        "Скрафти Незеритовый баллон кислорода — он автоматически пополняет воздух в инвентаре."
+      ],
+      "icon": "https://cdn.modrinth.com/data/XQDxCBVw/0805ce8af642e78c60c924d9a16eef814ca1f7ff.png",
+      "url": "https://modrinth.com/mod/ad-astra-giselle-addon",
+      "gallery": [
+        "https://cdn.modrinth.com/data/XQDxCBVw/images/f3a4fd7ccc41599672a43c872bda77a287c521a5.png",
+        "https://cdn.modrinth.com/data/XQDxCBVw/images/8a3ac5cc1ba4487d32688319cf940cf9ba5885fc_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "mekanism-ad-astra-ores",
+      "name": "Mekanism: Ad Astra Ores",
+      "category": "addons",
+      "tag": "Аддон Ad Astra + Mekanism",
+      "short": "Полная 2x–5x переработка космических руд (Деш, Острум, Калорит) в заводах Mekanism.",
+      "details": "Позволяет прогонять руду с Луны, Марса и Венеры через твои химические линии Mekanism и получать в разы больше слитков.",
+      "tips": [
+        "Закидывай сырой Деш, Острум и Калорит сразу в свою основную линию переработки Mekanism."
+      ],
+      "icon": "https://cdn.modrinth.com/data/KQwxMOPD/41b28dd28c38bc134df170ffec1627c2b46f5519.png",
+      "url": "https://modrinth.com/mod/mekanism-ad-astra-ores",
+      "gallery": [
+        "https://cdn.modrinth.com/data/KQwxMOPD/images/f2c76e9d1ca6bd91f07b740e35b8999e72990d2b.png",
+        "https://cdn.modrinth.com/data/KQwxMOPD/images/3f6432903c40754a006879333410da34902b7d1d_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "ad-astra-more-structures",
+      "name": "Ad Astra: More Structures + Dungeons & Villages",
+      "category": "world",
+      "tag": "Космо-структуры",
+      "short": "Базы, исследовательские комплексы, данжи и поселения на Луне, Марсе, Венере и Глацио.",
+      "details": "Наполняет космические планеты точками интереса, лутом и постройками, чтобы на каждой планете было что исследовать кроме добычи руд.",
+      "tips": [
+        "В сочетании с Lootr каждый игрок получает свой личный лут в космических базах."
+      ],
+      "icon": "https://cdn.modrinth.com/data/1Z4JHpyZ/dcd620d82985b46f090e09a20d3f2b4fbef02454_96.webp",
+      "url": "https://modrinth.com/mod/ad-astra-more-structures",
+      "gallery": [
+        "https://cdn.modrinth.com/data/1Z4JHpyZ/images/8b4a3f5f321225741edf9f8e1f2d0664b3b4f670_350.webp",
+        "https://cdn.modrinth.com/data/1Z4JHpyZ/images/a70e0394148585ac2ea65af946d81b74f407e087_350.webp"
+      ],
+      "source": "modrinth"
     }
   ],
   "chapters": [
@@ -1372,9 +1444,15 @@ window.PACK_DATA = {
     },
     {
       "num": "14",
+      "title": "Космос: Ad Astra",
+      "quests": 16,
+      "desc": "Компрессор, Верстак NASA, топливный завод, скафандр, ракеты 1–4 уровней, Луна и луноход, Марс, Венера, Глацио, крио-топливо, Jet Suit и автоматизация Giselle Addon."
+    },
+    {
+      "num": "15",
       "title": "Эндгейм-испытания (Финал)",
-      "quests": 9,
-      "desc": "7 крупных кросс-модовых челленджей (все 3 мега-реактора, фулл экипировка, квантовая логистика, антиматерия + инсаниум, все буры, империя колонии) и финальный трофей сборки."
+      "quests": 10,
+      "desc": "8 кросс-модовых челленджей (все 3 мега-реактора, фулл экипировка, квантовая логистика, антиматерия + инсаниум, все буры, империя колонии, покорение космоса) и финальный трофей."
     }
   ],
   "keybinds": [
@@ -1414,6 +1492,6 @@ window.PACK_DATA = {
       "note": "Пустыми руками — поднять сундук; ключом — настроить трубу Pipez"
     }
   ],
-  "version": "v1.3.0",
-  "totalJars": 127
+  "version": "v1.4.0",
+  "totalJars": 135
 };
