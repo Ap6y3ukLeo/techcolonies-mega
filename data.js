@@ -1,5 +1,5 @@
 window.PACK_DATA = {
-  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.1.0/TechColonies-Mega-1.21.1-Prism.zip",
+  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.2.0/TechColonies-Mega-1.21.1-Prism.zip",
   "mods": [
     {
       "slug": "minecolonies",
@@ -1036,6 +1036,259 @@ window.PACK_DATA = {
         "https://cdn.modrinth.com/data/DGiq4ZSW/images/e759ab0f578cb83aac3a2e51d646a4aba2d85d4f.jpeg"
       ],
       "source": "modrinth"
+    },
+    {
+      "slug": "copycats",
+      "name": "Create: Copycats+",
+      "category": "addons",
+      "tag": "Аддон Create",
+      "short": "Десятки новых копируемых форм (полублоки, лестницы, заборы, слои), принимающих текстуру любого блока.",
+      "details": "Сильно расширяет базовые copycat-блоки Create. Можно обшить любой завод и скрыть все шестерни и провода в стиле своей колонии.",
+      "tips": [
+        "Кликни по Copycat-блоку любым блоком из руки — он сразу скопирует его текстуру."
+      ],
+      "icon": "https://cdn.modrinth.com/data/UT2M39wf/17960b56556c644249686a22172eda0924f8bbe0_96.webp",
+      "url": "https://modrinth.com/mod/copycats",
+      "gallery": [
+        "https://cdn.modrinth.com/data/UT2M39wf/images/e86daed566bd26230e283ca4fe6225c11a48a84e_350.webp",
+        "https://cdn.modrinth.com/data/UT2M39wf/images/246b6b6067699d29d70842364d09dfde86bfde11_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "create-ore-excavation",
+      "name": "Create Ore Excavation",
+      "category": "addons",
+      "tag": "Аддон Create",
+      "short": "Поиск подземных рудных жил и промышленные буровые установки для бесконечной добычи.",
+      "details": "Находишь жилу рудным искателем, ставишь сверху буровую установку Create и подводишь вращение — получаешь стабильный поток железа, меди, цинка, золота или алмазов.",
+      "tips": [
+        "Идеально сочетается с поездами Create для доставки руды с месторождений на базу."
+      ],
+      "icon": "https://cdn.modrinth.com/data/ResbpANg/45cf8d089b09c9bf997d46c353baacf95572db43_96.webp",
+      "url": "https://modrinth.com/mod/create-ore-excavation",
+      "gallery": [
+        "https://cdn.modrinth.com/data/ResbpANg/images/0869149239442b4cedb659e2d53882bd24246cf5_350.webp",
+        "https://cdn.modrinth.com/data/ResbpANg/images/ac3b60106f1f644cb9ad3308b0343c749523518d_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "create-power-loader",
+      "name": "Create: Power Loader",
+      "category": "addons",
+      "tag": "Аддон Create",
+      "short": "Латунный и андезитовый прогрузчики чанков, работающие от вращения Create и прямо на поездах.",
+      "details": "Держат твои заводы и движущиеся поезда активными, даже если ты ушёл за тысячи блоков от базы.",
+      "tips": [
+        "Поставь Brass Chunk Loader прямо на поезд, чтобы он не застревал в непрогруженных чанках."
+      ],
+      "icon": "https://cdn.modrinth.com/data/wPQ6GgFE/2f6c7a922eeb1b1064737e95b3ba1794b0c2c980.png",
+      "url": "https://modrinth.com/mod/create-power-loader",
+      "gallery": [
+        "https://cdn.modrinth.com/data/wPQ6GgFE/images/8b93f46a413d928743525bcff2e3d9237f9b1e73_350.webp",
+        "https://cdn.modrinth.com/data/wPQ6GgFE/images/e1e3dde179adfb8edb5822aa20d77772b05b73ed_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "create-central-kitchen",
+      "name": "Create: Central Kitchen",
+      "category": "addons",
+      "tag": "Аддон Create + FD",
+      "short": "Глубокая автоматизация кулинарии Farmer's Delight и Brewin' And Chewin' механизмами Create.",
+      "details": "Позволяет разливать супы, соусы и напитки трубами Create, автоматически собирать бургеры и пироги на конвейере и кормить целый город MineColonies.",
+      "tips": [
+        "Используй Blaze Stove для автоматического подогрева сковородок и котелков."
+      ],
+      "icon": "https://cdn.modrinth.com/data/btq68HMO/d5c04195d567b0d7314bfadd993eb1ba44dd9c38_96.webp",
+      "url": "https://modrinth.com/mod/create-central-kitchen",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "create-deco",
+      "name": "Create Deco",
+      "category": "addons",
+      "tag": "Аддон Create",
+      "short": "Индустриальный декор: кирпичи, металлические мостики, решётки, лестницы, фонари и монеты.",
+      "details": "Помогает превратить набор механизмов в красивый фабричный цех с аккуратными проходами, ограждениями и табличками.",
+      "tips": [
+        "Все блоки крафтятся из стандартных металлов и кирпича без лишней рутины."
+      ],
+      "icon": "https://cdn.modrinth.com/data/sMvUb4Rb/b60e1330b10bd1d7b1f2c0b7337a25f73b0eb555_96.webp",
+      "url": "https://modrinth.com/mod/create-deco",
+      "gallery": [
+        "https://cdn.modrinth.com/data/sMvUb4Rb/images/58509c01dadcf6e3d5803a5c55bca64f9d1b61cd_350.webp",
+        "https://cdn.modrinth.com/data/sMvUb4Rb/images/ee4b157259d55e63ad672155e859f9320c10484b_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "extended-ae",
+      "name": "ExtendedAE",
+      "category": "addons",
+      "tag": "Аддон AE2",
+      "short": "Расширенные поставщики шаблонов, сборщики, беспроводные коннекторы и быстрые высекатели AE2.",
+      "details": "Решает нехватку слотов на большой базе: Extended Pattern Provider держит 36 шаблонов вместо 9, а Extended Inscriber печатает процессоры пачками.",
+      "tips": [
+        "ME Wireless Connector соединяет две части МЭ-сети по воздуху без тянущихся кабелей."
+      ],
+      "icon": "https://cdn.modrinth.com/data/JiOqfoFM/adb226f730bf7ae09bd01f63d0fef3dc48e54cab_96.webp",
+      "url": "https://modrinth.com/mod/extended-ae",
+      "gallery": [
+        "https://cdn.modrinth.com/data/JiOqfoFM/images/d01b555d13dbccc7e4aa3e7e81374360a56ee840_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "mekanism-weapons",
+      "name": "Mekanism Weapons",
+      "category": "addons",
+      "tag": "Аддон Mekanism",
+      "short": "Катаны и луки из осмия, лазурита, бронзы и очищенного обсидиана + Магнитизатор.",
+      "details": "Расширяет арсенал Mekanism быстрыми катанами (отлично работают с Better Combat!) и мощными составными луками.",
+      "tips": [
+        "Катана из очищенного обсидиана — один из лучших клинков до Meka-Tool."
+      ],
+      "icon": "https://cdn.modrinth.com/data/XpoGu4hu/d1d3a9032a78f5026316330ab79b398342e54b96_96.webp",
+      "url": "https://modrinth.com/mod/mekanism-weapons",
+      "gallery": [
+        "https://cdn.modrinth.com/data/XpoGu4hu/images/2d13692898bd0a7119d9ae47a15e8a9ac4028051_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "more-mekanism-processing",
+      "name": "More Mekanism Processing",
+      "category": "addons",
+      "tag": "Аддон Mekanism",
+      "short": "Добавляет полноценную 2x–5x переработку Mekanism для руд из других модов (цинк, никель, серебро и др.).",
+      "details": "По умолчанию Mekanism умножает только свои и ванильные руды. Этот аддон подключает к химическим линиям почти все руды из остальных модов сборки.",
+      "tips": [
+        "Просто закидывай сырую руду из Create и других модов в свою обычную линию Mekanism."
+      ],
+      "icon": "https://cdn.modrinth.com/data/fVa04tKz/2a848bb561026eb26e34ebc4b243cc9e63f02451_96.webp",
+      "url": "https://modrinth.com/mod/more-mekanism-processing",
+      "gallery": [
+        "https://cdn.modrinth.com/data/fVa04tKz/images/9f3509171c1d2470ce009757e40adeb9a0e27ae1_350.webp",
+        "https://cdn.modrinth.com/data/fVa04tKz/images/3a0a4786b2882ccf0d72ede792260a446e71d984_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "brewin-and-chewin",
+      "name": "Brewin' And Chewin'",
+      "category": "addons",
+      "tag": "Аддон FD",
+      "short": "Бочонки для варки напитков, выдержка сыров и новые баффы для кулинарии Farmer's Delight.",
+      "details": "Добавляет бочонок (Keg) с регулировкой температуры: можно варить эль, сидр, медовуху, выдерживать колёса сыра и готовить пиццу с фондю.",
+      "tips": [
+        "Температура бочонка зависит от блоков рядом (лёд охлаждает, костёр или магма греет)."
+      ],
+      "icon": "https://cdn.modrinth.com/data/hIu9KJTT/f7c591a80046859d3d45c04ecbbc54d264483d5e.png",
+      "url": "https://modrinth.com/mod/brewin-and-chewin",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "storage-delight",
+      "name": "Storage Delight",
+      "category": "addons",
+      "tag": "Аддон FD",
+      "short": "Кухонные шкафы, ящики и полки из всех пород дерева в стиле Farmer's Delight.",
+      "details": "Удобные и аккуратные шкафчики для хранения продуктов, посуды и инструментов на кухне.",
+      "tips": [
+        "Шкафы открываются даже если прямо над ними стоит твёрдый блок."
+      ],
+      "icon": "https://cdn.modrinth.com/data/LTTvOp5L/ea2f931c89c74b97d60df0a8048bea679a8123a8.gif",
+      "url": "https://modrinth.com/mod/storage-delight",
+      "gallery": [
+        "https://cdn.modrinth.com/data/LTTvOp5L/images/0cb63c76f8e9629cb750061f2a933518f64867c8_350.webp",
+        "https://cdn.modrinth.com/data/LTTvOp5L/images/73fab310cea87b9d2d7dfac535f8ff22088bcf0c_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "rustic-delight",
+      "name": "Rustic Delight",
+      "category": "addons",
+      "tag": "Аддон FD",
+      "short": "Кофе, болгарский перец, хлопок, блинчики, жареные кальмары и деревенская выпечка.",
+      "details": "Приятное расширение Farmer's Delight с бодрящим кофе (даёт скорость и спешку для копания!) и простыми рецептами.",
+      "tips": [
+        "Кофе удобно пить перед большим заходом в шахту с FTB Ultimine."
+      ],
+      "icon": "https://cdn.modrinth.com/data/foa4fGIH/eecc99e281522f2291081c48176f0faa84c107bc.png",
+      "url": "https://modrinth.com/mod/rustic-delight",
+      "gallery": [
+        "https://cdn.modrinth.com/data/foa4fGIH/images/2cbbb2483353f71ebf702cae0c37b6675f9cdcb3_350.webp",
+        "https://cdn.modrinth.com/data/foa4fGIH/images/85645adfcf8722eb2aff3fed1420fd2a5a31b5a8_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "lootr",
+      "name": "Lootr",
+      "category": "qol",
+      "tag": "Кооп-лут",
+      "short": "У каждого игрока свой личный лут в каждом сундуке данжа — идеально для игры с другом.",
+      "details": "Если играете вдвоём или компанией, больше не придётся делить сундуки в пирамидах, крепостях и шахтах YUNG's: каждый откроет сундук и получит свой собственный набор сокровищ.",
+      "tips": [
+        "Золотой сундук — ты его ещё не открывал, синий — уже залутал."
+      ],
+      "icon": "https://cdn.modrinth.com/data/EltpO5cN/3dc915eb1bbcd65654c17eb3870de4aba055d0c6_96.webp",
+      "url": "https://modrinth.com/mod/lootr",
+      "gallery": [
+        "https://cdn.modrinth.com/data/EltpO5cN/images/68da93cce6eaae588fe29b6d6db859538825433d_350.webp",
+        "https://cdn.modrinth.com/data/EltpO5cN/images/62f380a342592a8e21e02c1fdeff10c734f59355_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "easy-villagers",
+      "name": "Easy Villagers",
+      "category": "qol",
+      "tag": "Жители в блоках",
+      "short": "Подбирай ванильных жителей в инвентарь и ставь их в компактные торговые и железные блоки.",
+      "details": "Убирает лагающие загоны с десятками жителей: зажми Shift+ПКМ по жителю, забери его в карман и посади в Trader (торговля в 1 клик с обновлением сделок) или Iron Farm.",
+      "tips": [
+        "Не мешает жителям MineColonies — работает только с обычными ванильными жителями."
+      ],
+      "icon": "https://cdn.modrinth.com/data/Kaov2qgi/ceb583c0f27eaca42f6dfbe79ddec5e6142f1766_96.webp",
+      "url": "https://modrinth.com/mod/easy-villagers",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "just-enough-professions-jep",
+      "name": "JEP + JEED (Аддоны JEI)",
+      "category": "qol",
+      "tag": "Аддоны JEI",
+      "short": "Показывает в JEI рабочие столы всех профессий жителей и подробные описания всех эффектов зелий.",
+      "details": "Два лёгких дополнения к JEI: всегда видно, какой блок нужен для нужной профессии жителя и что конкретно делает любой эффект из модов.",
+      "tips": [
+        "Наведи на эффект в инвентаре или найди его в JEI, чтобы прочитать описание."
+      ],
+      "icon": "https://cdn.modrinth.com/data/kB56GtWA/2be012ae2466e6b9d454eaeb5ed2e00f1985cd63_96.webp",
+      "url": "https://modrinth.com/mod/just-enough-professions-jep",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "wireless-chargers",
+      "name": "Wireless Chargers",
+      "category": "energy",
+      "tag": "Беспроводная зарядка",
+      "short": "Компактные блоки беспроводной зарядки для механизмов рядом и твоего инвентаря.",
+      "details": "Заряжает любые машины в радиусе без проводов (удобно для тесных комнат), а также джетпаки, батарейки и инструменты в инвентаре.",
+      "tips": [
+        "Отличная ранняя альтернатива до крафта Player Transmitter из Powah."
+      ],
+      "icon": "https://cdn.modrinth.com/data/nCk7Sfz8/ba040dc31fc6b0565508b55a058eedfa5f66cde2_96.webp",
+      "url": "https://modrinth.com/mod/wireless-chargers",
+      "gallery": [],
+      "source": "modrinth"
     }
   ],
   "chapters": [
@@ -1137,6 +1390,6 @@ window.PACK_DATA = {
       "note": "Пустыми руками — поднять сундук; ключом — настроить трубу Pipez"
     }
   ],
-  "version": "v1.1.0",
-  "totalJars": 110
+  "version": "v1.2.0",
+  "totalJars": 127
 };
