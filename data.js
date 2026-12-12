@@ -1,5 +1,5 @@
 window.PACK_DATA = {
-  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.4.0/TechColonies-Mega-1.21.1-Prism.zip",
+  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.5.0/TechColonies-Mega-1.21.1-Prism.zip",
   "mods": [
     {
       "slug": "minecolonies",
@@ -1361,95 +1361,203 @@ window.PACK_DATA = {
         "https://cdn.modrinth.com/data/1Z4JHpyZ/images/a70e0394148585ac2ea65af946d81b74f407e087_350.webp"
       ],
       "source": "modrinth"
+    },
+    {
+      "slug": "every-mining-dimension",
+      "name": "Every Mining Dimension",
+      "category": "world",
+      "tag": "3 Мира руд",
+      "short": "Сразу 3 отдельных Мира руд — для Верхнего мира, Незера (с древними обломками) и Энда.",
+      "details": "Крафтишь компактный телепортер, ставишь на базе и попадаешь в ровное богатое ресурсами измерение. Идеально для FTB Ultimine, Цифрового шахтёра и буров Create, чтобы не портить ландшафт вокруг колонии.",
+      "tips": [
+        "Поставь Waystone прямо у точки входа в Мир руд для мгновенных прыжков."
+      ],
+      "icon": "https://cdn.modrinth.com/data/CbHJ6nd4/3db16fc9699f49eff30707601e548e88662a705d.png",
+      "url": "https://modrinth.com/mod/every-mining-dimension",
+      "gallery": [
+        "https://cdn.modrinth.com/data/CbHJ6nd4/images/4ae3314c713fe3aa80f890d71cd9da83f8fe00ef_350.webp",
+        "https://cdn.modrinth.com/data/CbHJ6nd4/images/917f1545269199ac2210afda463a1c8d4881b955_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "oh-the-biomes-weve-gone",
+      "name": "Oh The Biomes We've Gone",
+      "category": "world",
+      "tag": "50+ биомов",
+      "short": "Более 50 красочных биомов, новых пород дерева и уникальных пейзажей для Верхнего мира, Незера и Энда.",
+      "details": "От красных каньонов и заснеженных хвойных лесов до цветущих рощ и багровых джунглей. Работает через TerraBlender вместе с Biomes O' Plenty и Regions Unexplored.",
+      "tips": [
+        "Используй Nature's Compass, чтобы быстро найти любимый биом под город."
+      ],
+      "icon": "https://cdn.modrinth.com/data/NTi7d3Xc/dd307fc5ac2b3da4f02104bfa0fe93f470108d82.png",
+      "url": "https://modrinth.com/mod/oh-the-biomes-weve-gone",
+      "gallery": [
+        "https://cdn.modrinth.com/data/NTi7d3Xc/images/594484edb455fd75b8f9ede74320292f5b174bdd_350.webp",
+        "https://cdn.modrinth.com/data/NTi7d3Xc/images/c31ed3fe80b680e47265dfc069369c84ce3a178c_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "regions-unexplored",
+      "name": "Regions Unexplored",
+      "category": "world",
+      "tag": "70+ биомов",
+      "short": "Ещё 70+ атмосферных биомов: цветущие степи, древние леса, болота, вулканы и альпийские луга.",
+      "details": "Делает путешествия по миру по-настоящему разнообразными и добавляет десятки новых пород дерева и камня для декора.",
+      "tips": [
+        "Отлично сочетается с FramedBlocks и Copycats+ для строительства базы."
+      ],
+      "icon": "https://cdn.modrinth.com/data/Tkikq67H/e1e85f8a91f09154c2e822fd9a15e167c0230a31_96.webp",
+      "url": "https://modrinth.com/mod/regions-unexplored",
+      "gallery": [
+        "https://cdn.modrinth.com/data/Tkikq67H/images/c3039407d11bef3f847c67d454c8bb5011e79953_350.webp",
+        "https://cdn.modrinth.com/data/Tkikq67H/images/289ffe11fdbe07cfa9709424aaefcdf606494cfc_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "incendium",
+      "name": "Incendium",
+      "category": "world",
+      "tag": "Новый Незер",
+      "short": "Полная переработка Незера: 8 новых адских биомов, замки, крепости и атмосферные структуры.",
+      "details": "Превращает однообразный Незер в полноценное приключение с багровыми каньонами, токсичными пустошами и грандиозными замками пиглинов.",
+      "tips": [
+        "Возьми дельтаплан или джетпак — перелетать ущелья Incendium одно удовольствие."
+      ],
+      "icon": "https://cdn.modrinth.com/data/ZVzW5oNS/65c8dcaaf260e5b2182c228a1a442c792a7c4782.jpeg",
+      "url": "https://modrinth.com/mod/incendium",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "nullscape",
+      "name": "Nullscape",
+      "category": "world",
+      "tag": "Новый Энд",
+      "short": "Переработка островов Энда: хрустальные пики, парящие долины и сумрачные пустоши.",
+      "details": "Делает Край красивым и масштабным, оставаясь полностью в рамках ванильных блоков.",
+      "tips": [
+        "С Элитрами в слоте Curios исследовать острова Nullscape намного удобнее."
+      ],
+      "icon": "https://cdn.modrinth.com/data/LPjGiSO4/30249e0548b8643b1559889eab585683cb397f3a_96.webp",
+      "url": "https://modrinth.com/mod/nullscape",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "tectonic",
+      "name": "Tectonic",
+      "category": "world",
+      "tag": "Рельеф мира",
+      "short": "Величественные горные хребты, широкие реки, глубокие океаны и подземные реки.",
+      "details": "Меняет масштаб самого рельефа: горы становятся выше облаков, а долины просторными — идеальный фон для большого города MineColonies.",
+      "tips": [
+        "На высоких пиках Tectonic ветрогенераторы Mekanism выдают максимальную мощность."
+      ],
+      "icon": "https://cdn.modrinth.com/data/lWDHr9jE/d8b3413f797479dcc0d8764756613e449a358a2e_96.webp",
+      "url": "https://modrinth.com/mod/tectonic",
+      "gallery": [
+        "https://cdn.modrinth.com/data/lWDHr9jE/images/f58d0d6af34191ac2fc45e13d080f64696ea11ba_350.webp",
+        "https://cdn.modrinth.com/data/lWDHr9jE/images/e312ff19967d89e3fd79f2d5b78270a44fb9f216_350.webp"
+      ],
+      "source": "modrinth"
     }
   ],
   "chapters": [
     {
       "num": "01",
       "title": "Старт, Ultimine и Инструменты",
-      "quests": 15,
-      "desc": "Быстрый старт, FTB Ultimine с формами, компасы, Waystones, Easy Villagers, строительные жезлы, мусорки, роутеры, алмазы и незерит."
+      "quests": 19,
+      "desc": "Быстрый старт, щит и броня, FTB Ultimine с формами, компасы, Waystones, Easy Villagers, строительные жезлы, FramedBlocks, мусорки, роутеры, алмазы и незерит."
     },
     {
       "num": "02",
       "title": "Движение, Рюкзаки и Чары",
-      "quests": 16,
-      "desc": "ParCool, крюк-кошка и модификатор, дельтапланы, рюкзаки от базового до незеритового, артефакты и полная ветка Apothic Enchanting до Драконьей полки."
+      "quests": 21,
+      "desc": "ParCool, спальник и гамак, крюк-кошка до двойного моторизованного, все дельтапланы, рюкзаки до незеритового, мимики и полная ветка Apothic Enchanting."
     },
     {
       "num": "03",
-      "title": "Кулинария и Пивоварение",
+      "title": "Миры руд и Измерения",
       "quests": 9,
-      "desc": "Farmer's Delight, умная кухня Cooking for Blockheads с раковиной, бочонок Brewin' And Chewin', сыроварение и аддоны измерений."
+      "desc": "Телепортеры и высадка во все 3 Мира руд (Верхний, Незер, Энд), исследование Незера Incendium, Энда Nullscape, Дракон и Элитры."
     },
     {
       "num": "04",
-      "title": "MineColonies: Основание Города",
-      "quests": 13,
-      "desc": "От Лагеря снабжения, Build Tool и Ратуши до Строителя, Таверны, Лесопилки, Шахты, Ферм, Ресторана, Склада и Курьеров."
+      "title": "Кулинария и Пивоварение",
+      "quests": 9,
+      "desc": "Farmer's Delight, умная кухня Cooking for Blockheads с бесконечной водой, бочонок Brewin' And Chewin', сыроварение и аддоны измерений."
     },
     {
       "num": "05",
+      "title": "MineColonies: Основание Города",
+      "quests": 18,
+      "desc": "От Лагеря снабжения, Build Tool и Ратуши до Строителя, Таверны, Больницы, Школы, Лесопилки, Каменотёса, Плавильни, Шахты, Ферм, Ресторана, Склада и Курьеров."
+    },
+    {
+      "num": "06",
       "title": "MineColonies: Наука и Армия",
       "quests": 6,
       "desc": "Сторожевые башни, Университет, Кузница, Казармы, Академия боя, Стрельбище и связка Склада с заводами."
     },
     {
-      "num": "06",
-      "title": "Create 6: Кинетика и Цеха",
-      "quests": 16,
-      "desc": "Полная цепочка: андезит -> водяные колёса -> конвейеры -> пресс/миксер -> латунь -> электронная лампа -> Deployer -> Точный механизм -> рука -> сборщики -> паровой двигатель и поезда."
-    },
-    {
       "num": "07",
-      "title": "Create Аддоны: Энергия и Буры",
-      "quests": 11,
-      "desc": "Альтернатор и электромотор (Crafts & Additions), катушки и ториевый реактор (New Age), буровые установки (Ore Excavation), жидкий опыт (Enchantment Industry), прогрузчик и пневмо-джетпак."
+      "title": "Create 6: Кинетика и Цеха",
+      "quests": 22,
+      "desc": "Полная цепочка от валов, коробок передач, вентиляторов, баков и комбайнов до латунных воронок, Deployer, Точного механизма, Руки, сборщиков, парового двигателя и поездов."
     },
     {
       "num": "08",
-      "title": "Powah: Энергия и Нитро",
-      "quests": 12,
-      "desc": "Последовательный путь по всем тирам: Паста -> Шар -> Закалённый -> Пылающий -> Беспроводная зарядка игрока -> Ниотический -> Нитро-реактор (36 блоков)."
+      "title": "Create Аддоны: Энергия и Буры",
+      "quests": 14,
+      "desc": "Crafts & Additions, New Age (магниты и ториевый реактор), Ore Excavation (до Незеритового бура), Enchantment Industry, Power Loader, Connected, Slice & Dice, Copycats+ и Create Jetpack."
     },
     {
       "num": "09",
-      "title": "Mekanism: Заводы и Реакторы",
-      "quests": 17,
-      "desc": "От осмия и стали до линий 2x–4x, Робита, Цифрового шахтёра, Реактора деления, Турбины, Полония, СПС с Антиматерией и Термоядерного реактора."
+      "title": "Powah: Энергия и Нитро",
+      "quests": 16,
+      "desc": "Все тиры от Пасты и базовых энергоячеек до Закалённого, Пылающего, Беспроводной зарядки игрока, Ниотического, Спирального и Нитро-реактора (36 блоков)."
     },
     {
       "num": "10",
-      "title": "AE2, ExtendedAE и Склады",
-      "quests": 14,
-      "desc": "Pipez, Functional/Sophisticated Storage, процессоры AE2, диски 64k, беспроводной терминал, Applied Mekanistics, Матрица Сборщиков ExtendedAE, AdvancedAE и Квантовый мост."
+      "title": "Mekanism: Заводы и Реакторы",
+      "quests": 23,
+      "desc": "От теплогенератора, осмия, стали и HDPE-пластика до линий 4x, Квантового телепортатора, Робита, Цифрового шахтёра, Реактора деления, Турбины, Индукционной матрицы, Полония, СПС с Антиматерией и Термоядерного реактора."
     },
     {
       "num": "11",
-      "title": "Industrial Foregoing и Души",
-      "quests": 10,
-      "desc": "Рамки от Pity до Supreme, пластик, автофермы, розовая слизь, дробилка мобов, Лазерный рудный бур и ускорение базы душами Вардена (IF: Souls)."
+      "title": "AE2, ExtendedAE и Склады",
+      "quests": 19,
+      "desc": "Pipez, ящики, умные сундуки, Зарядник, Умные/Плотные кабели, шины, диски 64k, процессор 64k, беспроводной терминал, Applied Mekanistics, Матрица Сборщиков, Extended/AdvancedAE и Квантовый мост."
     },
     {
       "num": "12",
-      "title": "Джетпаки, Оружие и MekaSuit",
-      "quests": 8,
-      "desc": "Iron Jetpacks, водородный джетпак, паксель, обсидиановая броня, Атомный разборщик, Мека-Катана и Лук, финальный экзокостюм MekaSuit."
+      "title": "Industrial Foregoing и Души",
+      "quests": 14,
+      "desc": "Рамки от Pity до Supreme, пластик, снятие чар, гидропонные грядки, розовая слизь, дробилка мобов, Стазис-камера, Бур Бесконечности, Лазерный рудный бур и ускорение душами Вардена (IF: Souls)."
     },
     {
       "num": "13",
-      "title": "Mystical Agriculture и Инсаниум",
-      "quests": 8,
-      "desc": "От инферия и Алтаря наполнения до Мастер-кристалла, Супремиум-брони, 6-го тира Инсаниума и семян Звёзд Незера / Яиц Дракона."
+      "title": "Джетпаки, Оружие и MekaSuit",
+      "quests": 10,
+      "desc": "Iron Jetpacks, водородный джетпак, паксель, обсидиановая броня, Атомный разборщик, Мека-Катана, Лук, Мека-Пушка, модули и финальный MekaSuit."
     },
     {
       "num": "14",
-      "title": "Космос: Ad Astra",
-      "quests": 16,
-      "desc": "Компрессор, Верстак NASA, топливный завод, скафандр, ракеты 1–4 уровней, Луна и луноход, Марс, Венера, Глацио, крио-топливо, Jet Suit и автоматизация Giselle Addon."
+      "title": "Mystical Agriculture и Инсаниум",
+      "quests": 10,
+      "desc": "Осколки Процветания, Кинжал душ, ускорители роста и лейка, Алтарь наполнения, Мастер-кристалл, Супремиум-броня, 6-й тир Инсаниума и семена Яиц Дракона."
     },
     {
       "num": "15",
+      "title": "Космос: Ad Astra",
+      "quests": 20,
+      "desc": "Компрессор, Верстак NASA, ракетные двигатели, топливный завод, скафандр, Орбитальная станция Земли, ракеты 1–4 уровней, Луна и луноход, Марс, Меркурий и Этрионная печь, Венера, Глацио, нормализатор гравитации, Jet Suit и Giselle Addon."
+    },
+    {
+      "num": "16",
       "title": "Эндгейм-испытания (Финал)",
       "quests": 10,
       "desc": "8 кросс-модовых челленджей (все 3 мега-реактора, фулл экипировка, квантовая логистика, антиматерия + инсаниум, все буры, империя колонии, покорение космоса) и финальный трофей."
@@ -1492,6 +1600,6 @@ window.PACK_DATA = {
       "note": "Пустыми руками — поднять сундук; ключом — настроить трубу Pipez"
     }
   ],
-  "version": "v1.4.0",
-  "totalJars": 135
+  "version": "v1.5.0",
+  "totalJars": 143
 };
