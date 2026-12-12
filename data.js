@@ -1,5 +1,5 @@
 window.PACK_DATA = {
-  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.6.0/TechColonies-Mega-1.21.1-Prism.zip",
+  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.7.0/TechColonies-Mega-1.21.1-Prism.zip",
   "mods": [
     {
       "slug": "melon-ai-companion",
@@ -1462,6 +1462,69 @@ window.PACK_DATA = {
         "https://cdn.modrinth.com/data/lWDHr9jE/images/e312ff19967d89e3fd79f2d5b78270a44fb9f216_350.webp"
       ],
       "source": "modrinth"
+    },
+    {
+      "slug": "industrialupgrade",
+      "name": "[IU] Industrial Upgrade",
+      "category": "tech",
+      "tag": "Наследник IC2",
+      "short": "Глубокая техно-прогрессия в духе IC2: энергия EU, солнечные панели до Гравитонной, Молекулярный преобразователь, Материя, Квантовая броня и Ваджра.",
+      "details": "Огромный индустриальный мод от Denfop с тысячами механизмов и апгрейдов: дробители, компрессоры, MFSU, многоуровневые солнечные панели, производство материи, ядерные реакторы, буры и Ультимативная Ваджра.",
+      "tips": [
+        "Используй Power Utilities, чтобы свободно конвертировать энергию между EU и FE из Powah/Mekanism."
+      ],
+      "icon": "https://cdn.modrinth.com/data/uWvWTs7C/8e3cfa8376dbb3f3a77f0843eb888ff5af91eab8_96.webp",
+      "url": "https://modrinth.com/mod/industrialupgrade",
+      "gallery": [
+        "https://cdn.modrinth.com/data/uWvWTs7C/images/d1584d22b4442b47ae4a93c3c5acd4f9ec1f7bdc_350.webp",
+        "https://cdn.modrinth.com/data/uWvWTs7C/images/663dfa3447ada8d1234b486bf16cd6d949c7c29b_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "power-utilities",
+      "name": "Power Utilities (EU <-> FE)",
+      "category": "addons",
+      "tag": "Аддон IU",
+      "short": "Конвертеры энергии EU <-> FE/RF: объединяет электросеть Industrial Upgrade с Mekanism, Powah, AE2 и Create.",
+      "details": "Позволяет питать энергоёмкий Молекулярный преобразователь и карьеры IU от твоих реакторов Powah/Mekanism — или наоборот.",
+      "tips": [
+        "Вставляй модули FE и IC внутрь блока Power Utilities для нужного направления конвертации."
+      ],
+      "icon": "https://cdn.modrinth.com/data/EqI9kqZg/d358a8db3e54e40fddd903973a96e7579c2189bf_96.webp",
+      "url": "https://modrinth.com/mod/power-utilities",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "simply-quarries",
+      "name": "Simply Quarries",
+      "category": "addons",
+      "tag": "Аддон IU",
+      "short": "Карьеры всех тиров (от обычного до Фотонного) для промышленной выработки целых чанков.",
+      "details": "Идеальный партнёр для 3 Миров руд: ставишь карьер, подключаешь энергию и трубу в МЭ-сеть — и получаешь тысячи руд в минуту.",
+      "tips": [
+        "Ставь карьеры в Мире руд (Every Mining Dimension), чтобы не портить рельеф возле колонии."
+      ],
+      "icon": "https://cdn.modrinth.com/data/nbGJGzDE/a8ffa81d61a24ccb69d92c73bb9f78de280a8e08_96.webp",
+      "url": "https://modrinth.com/mod/simply-quarries",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "quantum-generators",
+      "name": "Quantum Generators",
+      "category": "addons",
+      "tag": "Аддон IU",
+      "short": "Компактные эндгейм-генераторы (Улучшенный, Квантовый, Фотонный, Гравитонный) для огромных мощностей EU.",
+      "details": "Заменяют целые поля солнечных панелей на позднем этапе развития и легко питают Четверной молекулярный преобразователь.",
+      "tips": [
+        "Отлично сочетаются с Power Utilities для питания всей базы."
+      ],
+      "icon": "https://cdn.modrinth.com/data/MLHIc0w1/efe1cd8527a2ea30390e5372dc141e4729513278_96.webp",
+      "url": "https://modrinth.com/mod/quantum-generators",
+      "gallery": [],
+      "source": "modrinth"
     }
   ],
   "chapters": [
@@ -1527,39 +1590,45 @@ window.PACK_DATA = {
     },
     {
       "num": "11",
+      "title": "Industrial Upgrade и Аддоны",
+      "quests": 18,
+      "desc": "Молот и кусачки, BatBox, Power Utilities (EU<->FE), базовый цех, MFE, Алмазный бур, солнечные панели до Гравитонной, Молекулярный преобразователь, Материя, Квантовая броня, Ваджра, Simply Quarries и Quantum Generators."
+    },
+    {
+      "num": "12",
       "title": "AE2, ExtendedAE и Склады",
       "quests": 19,
       "desc": "Pipez, ящики, умные сундуки, Зарядник, Умные/Плотные кабели, шины, диски 64k, процессор 64k, беспроводной терминал, Applied Mekanistics, Матрица Сборщиков, Extended/AdvancedAE и Квантовый мост."
     },
     {
-      "num": "12",
+      "num": "13",
       "title": "Industrial Foregoing и Души",
       "quests": 14,
       "desc": "Рамки от Pity до Supreme, пластик, снятие чар, гидропонные грядки, розовая слизь, дробилка мобов, Стазис-камера, Бур Бесконечности, Лазерный рудный бур и ускорение душами Вардена (IF: Souls)."
     },
     {
-      "num": "13",
+      "num": "14",
       "title": "Джетпаки, Оружие и MekaSuit",
       "quests": 10,
       "desc": "Iron Jetpacks, водородный джетпак, паксель, обсидиановая броня, Атомный разборщик, Мека-Катана, Лук, Мека-Пушка, модули и финальный MekaSuit."
     },
     {
-      "num": "14",
+      "num": "15",
       "title": "Mystical Agriculture и Инсаниум",
       "quests": 10,
       "desc": "Осколки Процветания, Кинжал душ, ускорители роста и лейка, Алтарь наполнения, Мастер-кристалл, Супремиум-броня, 6-й тир Инсаниума и семена Яиц Дракона."
     },
     {
-      "num": "15",
+      "num": "16",
       "title": "Космос: Ad Astra",
       "quests": 20,
       "desc": "Компрессор, Верстак NASA, ракетные двигатели, топливный завод, скафандр, Орбитальная станция Земли, ракеты 1–4 уровней, Луна и луноход, Марс, Меркурий и Этрионная печь, Венера, Глацио, нормализатор гравитации, Jet Suit и Giselle Addon."
     },
     {
-      "num": "16",
+      "num": "17",
       "title": "Эндгейм-испытания (Финал)",
-      "quests": 10,
-      "desc": "8 кросс-модовых челленджей (все 3 мега-реактора, фулл экипировка, квантовая логистика, антиматерия + инсаниум, все буры, империя колонии, покорение космоса) и финальный трофей."
+      "quests": 11,
+      "desc": "9 кросс-модовых челленджей (все 3 мега-реактора, фулл экипировка, квантовая логистика, антиматерия + инсаниум, все буры, империя колонии, покорение космоса, повелитель EU и материи) и финальный трофей."
     }
   ],
   "keybinds": [
@@ -1604,6 +1673,6 @@ window.PACK_DATA = {
       "note": "Пустыми руками — поднять сундук; ключом — настроить трубу Pipez"
     }
   ],
-  "version": "v1.6.0",
-  "totalJars": 141
+  "version": "v1.7.0",
+  "totalJars": 145
 };
