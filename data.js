@@ -1,6 +1,23 @@
 window.PACK_DATA = {
-  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.5.1/TechColonies-Mega-1.21.1-Prism.zip",
+  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.6.0/TechColonies-Mega-1.21.1-Prism.zip",
   "mods": [
+    {
+      "slug": "melon-ai-companion",
+      "name": "Арбуз-ИИ (Melon AI Companion)",
+      "category": "qol",
+      "tag": "Эксклюзив сборки",
+      "short": "Летающий 3D-арбуз рядом с тобой на базе DeepSeek: видит, на что ты смотришь, шутит и отвечает по микрофону (V) или в чате.",
+      "details": "Фирменный клиентский мод сборки. Арбуз парит возле плеча, считывает блок или моба перед тобой (до 24 блоков), ХП, измерение и предмет в руке, и общается в дерзком научном стиле, обращаясь по твоему игровому нику. Выключается в 1 клик в меню Esc или командой /arbuz off.",
+      "tips": [
+        "Введи свой ключ DeepSeek прямо в чате: /arbuz key sk-...",
+        "Для голоса на удержание V добавь бесплатный ключ Groq Whisper: /arbuz sttkey gsk_...",
+        "В чате пиши !арбуз <вопрос>, чтобы общаться текстом без спама в общий чат."
+      ],
+      "icon": "",
+      "url": "https://github.com/Ap6y3ukLeo/techcolonies-mega",
+      "gallery": [],
+      "source": "curseforge"
+    },
     {
       "slug": "minecolonies",
       "name": "MineColonies",
@@ -1557,6 +1574,11 @@ window.PACK_DATA = {
       "note": "Зажми и ломай жилу; Shift + ~ + колёсико меняет форму копания"
     },
     {
+      "key": "V (зажать)",
+      "name": "Говорить с Арбузом-ИИ",
+      "note": "Push-to-Talk микрофон (или чат !арбуз <вопрос>; выключение в меню Esc)"
+    },
+    {
       "key": "B",
       "name": "Открыть рюкзак",
       "note": "Sophisticated Backpacks из слота спины Curios"
@@ -1582,6 +1604,6 @@ window.PACK_DATA = {
       "note": "Пустыми руками — поднять сундук; ключом — настроить трубу Pipez"
     }
   ],
-  "version": "v1.5.1",
-  "totalJars": 140
+  "version": "v1.6.0",
+  "totalJars": 141
 };
