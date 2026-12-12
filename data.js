@@ -1,5 +1,5 @@
 window.PACK_DATA = {
-  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.0.0/TechColonies-Mega-1.21.1-Prism.zip",
+  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.1.0/TechColonies-Mega-1.21.1-Prism.zip",
   "mods": [
     {
       "slug": "minecolonies",
@@ -14,7 +14,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://media.forgecdn.net/avatars/thumbnails/41/680/256/256/635999200063962019.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies",
-      "gallery": []
+      "gallery": [],
+      "source": "curseforge"
     },
     {
       "slug": "structurize",
@@ -28,7 +29,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://media.forgecdn.net/avatars/thumbnails/162/647/256/256/636677942988125938.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/structurize",
-      "gallery": []
+      "gallery": [],
+      "source": "curseforge"
     },
     {
       "slug": "domum-ornamentum",
@@ -42,7 +44,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://media.forgecdn.net/avatars/thumbnails/451/848/256/256/637714696197751039.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum",
-      "gallery": []
+      "gallery": [],
+      "source": "curseforge"
     },
     {
       "slug": "create",
@@ -56,7 +59,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/LNytGWDc/61d716699bcf1ec42ed4926a9e1c7311be6087e2_96.webp",
       "url": "https://modrinth.com/mod/create",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "mekanism",
@@ -70,7 +74,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/Ce6I4WUE/ea185eb1300a64867f89101d4798e71a54ef6bed_96.webp",
       "url": "https://modrinth.com/mod/mekanism",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "mekanism-generators",
@@ -84,7 +89,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/OFVYKsAk/ea185eb1300a64867f89101d4798e71a54ef6bed_96.webp",
       "url": "https://modrinth.com/mod/mekanism-generators",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "industrial-foregoing",
@@ -98,7 +104,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/lWxpUd04/a49f4b8e396b3ad4537e02e1c5e95c4c5074f96c_96.webp",
       "url": "https://modrinth.com/mod/industrial-foregoing",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "mystical-agriculture",
@@ -115,7 +122,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/C95ReXie/images/905df0baa810e976e55a013eff7c9ddcec104328_350.webp",
         "https://cdn.modrinth.com/data/C95ReXie/images/fb871dcf1833558abfc56dc2b9f39bf57fe01572_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "pipez",
@@ -129,7 +137,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/iRmWy6ga/be55098fe4886146924fd873e88169c10bf47051.png",
       "url": "https://modrinth.com/mod/pipez",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "construction-sticks",
@@ -146,7 +155,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/ooyjDLZt/images/423f7c413a635332783cb197d4839dfacb1a34bc_350.webp",
         "https://cdn.modrinth.com/data/ooyjDLZt/images/749cb11f527bce66a64bb3794d791413a5c4b36a.png"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "trash-cans",
@@ -163,7 +173,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/4QrnfueM/images/a39e5c06875f6c05aa0ead8d3af2c8b1b12d4434.png",
         "https://cdn.modrinth.com/data/4QrnfueM/images/8725cc119d17b43576390907e0ff57ed2d1289da.png"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "entangled",
@@ -180,7 +191,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/rylMOguI/images/13a544364346a86f7bcade85fa4e04569afdce48.png",
         "https://cdn.modrinth.com/data/rylMOguI/images/bcab7be51d9548e07bfeb55af8fb032e8e0a1e89.png"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "modular-routers",
@@ -196,7 +208,8 @@ window.PACK_DATA = {
       "url": "https://modrinth.com/mod/modular-routers",
       "gallery": [
         "https://cdn.modrinth.com/data/EuTS81Z3/images/b802ce24433eda39515c26e604b068d1a45604fe.png"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "framedblocks",
@@ -212,7 +225,8 @@ window.PACK_DATA = {
       "url": "https://modrinth.com/mod/framedblocks",
       "gallery": [
         "https://cdn.modrinth.com/data/wbgfS34j/images/52cb289202ca10fb02169640c61759276fbfda5d_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "powah",
@@ -226,7 +240,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/KZO4S4DO/2105466943534568c3a1a837df50fd4f5f2e3e14_96.webp",
       "url": "https://modrinth.com/mod/powah",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "ae2",
@@ -240,7 +255,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/XxWD5pD3/60b001515abbf6ebf32bc2729b0ddd95d2793feb_96.webp",
       "url": "https://modrinth.com/mod/ae2",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "sophisticated-storage",
@@ -254,7 +270,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/hMlaZH8f/8c041db5cf8062e7471d5e239836c8b807853def_96.webp",
       "url": "https://modrinth.com/mod/sophisticated-storage",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "functional-storage",
@@ -270,7 +287,8 @@ window.PACK_DATA = {
       "url": "https://modrinth.com/mod/functional-storage",
       "gallery": [
         "https://cdn.modrinth.com/data/cO40ZIg3/images/f27a8754015cf47da9d74fb939e2c8a9b10c7c8a_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "parcool",
@@ -286,7 +304,8 @@ window.PACK_DATA = {
       "url": "https://modrinth.com/mod/parcool",
       "gallery": [
         "https://cdn.modrinth.com/data/Fsvx2bdR/images/73b52d46093869ff2d19e414084ad943598fd4c6.gif"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "grappling-hook-mod",
@@ -300,7 +319,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/hGWjTxOA/961b732e3712e90c7dad63ae7d98f3c1e418e2c4.png",
       "url": "https://modrinth.com/mod/grappling-hook-mod",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "gliders",
@@ -317,7 +337,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/XiC6HzoU/images/bf2a7540b8624ab7a3fcf0fe84df835a03f7e8bc.gif",
         "https://cdn.modrinth.com/data/XiC6HzoU/images/2f81155aa2820df6bf2b8429ed4c60065f126c23_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "better-combat",
@@ -334,7 +355,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/5sy6g3kz/images/38efa008bc297aa49572761bed1eff2399a1b2dc.gif",
         "https://cdn.modrinth.com/data/5sy6g3kz/images/d05e3c914008be42cb89db190ae73f767ca97873.gif"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "iron-jetpacks",
@@ -351,7 +373,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/DWIEOniQ/images/0a61aaadea1aed2e3fe2fa49b68264861ab8dee1_350.webp",
         "https://cdn.modrinth.com/data/DWIEOniQ/images/1308a2ef006a1f6f31c03da66d438b1325b0b56b_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "mekanism-tools",
@@ -365,7 +388,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/tqQpq1lt/ea185eb1300a64867f89101d4798e71a54ef6bed_96.webp",
       "url": "https://modrinth.com/mod/mekanism-tools",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "sophisticated-backpacks",
@@ -379,7 +403,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/TyCTlI4b/e31c7e2f8769d317339e25b2a8d1b40fbf312729_96.webp",
       "url": "https://modrinth.com/mod/sophisticated-backpacks",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "artifacts",
@@ -396,7 +421,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/P0Mu4wcQ/images/2a60a264a5e4eedee4a4632631d8e1c1a77f2deb_350.webp",
         "https://cdn.modrinth.com/data/P0Mu4wcQ/images/92f3317bc77477b16b81dcdba15c261010716d32_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "elytra-slot",
@@ -413,7 +439,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/mSQF1NpT/images/6847074da4537f1a9ec5f88ee9c80d55be602d6b.png",
         "https://cdn.modrinth.com/data/mSQF1NpT/images/63628b77ad11dcbdccf712af1ba0168b07427e62.png"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "charm-of-undying",
@@ -430,7 +457,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/b5GyyYkp/images/3667aef922fe6035f2d6fb21dcb8ed791e752735.png",
         "https://cdn.modrinth.com/data/b5GyyYkp/images/60f95fa4606df0b70fcbaf233a5e768366895953.png"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "comforts",
@@ -447,7 +475,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/SaCpeal4/images/ab0d2c0414ae5ebb78edfae6ed0808e6e41c084e_350.webp",
         "https://cdn.modrinth.com/data/SaCpeal4/images/cb49cf3d99c2cf0ea70936cfedb1a4f81821e34a.png"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "apothic-enchanting",
@@ -461,7 +490,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/pL8MtgqY/ce6e2bd43d3800c5ffef5fc5bf1423c95add7300_96.webp",
       "url": "https://modrinth.com/mod/apothic-enchanting",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "enchantment-descriptions",
@@ -478,7 +508,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/UVtY3ZAC/images/3b02bcdbb17979e1f8b7319b6c9bdd47c6dd75f7.png",
         "https://cdn.modrinth.com/data/UVtY3ZAC/images/50947d58838df709ca9a644de8a7b50e2629c02d.png"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "curios",
@@ -492,7 +523,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/vvuO3ImH/2a7323ca80849de0bcb50299e18acdf8bf394682.png",
       "url": "https://modrinth.com/mod/curios",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "biomes-o-plenty",
@@ -509,7 +541,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/HXF82T3G/images/0e0646c3b6c103b40e9028b132970f42751a5c57_350.webp",
         "https://cdn.modrinth.com/data/HXF82T3G/images/2debe9e0c38f3f302a60029883d8ce2121e375af_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "terralith",
@@ -526,7 +559,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/8oi3bsk5/images/c4168f5d280c85e0e3d050bb8f3bc776fd0762d4_350.webp",
         "https://cdn.modrinth.com/data/8oi3bsk5/images/4957da7c3da1386fb12b76001a2321be7b2ff9bc_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "yungs-better-dungeons",
@@ -543,7 +577,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/o1C1Dkj5/images/45d0d4d902aac0cdda4db45f92a9470429f1fd8a_350.webp",
         "https://cdn.modrinth.com/data/o1C1Dkj5/images/4efef54c35e02be3df44598dfe3e6babf145ab25_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "travelers-titles",
@@ -560,7 +595,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/JtifUr64/images/807b3b37a93412ee069221c65af50dcde31a8173_350.webp",
         "https://cdn.modrinth.com/data/JtifUr64/images/480892b8b07b1033beb494ffab985ef2a37cbc85_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "farmers-delight",
@@ -577,7 +613,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/R2OftAxM/images/cae99b4488deda3ba6c3ad25fabbddd0dff154fc_350.webp",
         "https://cdn.modrinth.com/data/R2OftAxM/images/ae533ae3e35b41e9063d3edba36b5b18ac6f0f25_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "cooking-for-blockheads",
@@ -594,7 +631,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/vJnhuDde/images/a614c1511d462fc24879b67326303193312df6ad_350.webp",
         "https://cdn.modrinth.com/data/vJnhuDde/images/1d7722a940789ab17c741891c5fc71bac06de2c1_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "ftb-ultimine",
@@ -608,7 +646,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://media.forgecdn.net/avatars/thumbnails/972/578/256/256/638474886453116037.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge",
-      "gallery": []
+      "gallery": [],
+      "source": "curseforge"
     },
     {
       "slug": "ftb-quests",
@@ -622,7 +661,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://media.forgecdn.net/avatars/thumbnails/972/571/256/256/638474884805475097.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
-      "gallery": []
+      "gallery": [],
+      "source": "curseforge"
     },
     {
       "slug": "ftb-chunks",
@@ -636,7 +676,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://media.forgecdn.net/avatars/thumbnails/972/573/256/256/638474885347244172.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge",
-      "gallery": []
+      "gallery": [],
+      "source": "curseforge"
     },
     {
       "slug": "waystones",
@@ -653,7 +694,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/LOpKHB2A/images/6f91f54ef37b6b19c06685231d81f03d28601e6d_350.webp",
         "https://cdn.modrinth.com/data/LOpKHB2A/images/92710408f5a5af74912862a94e7fc30166f191ea_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "jei",
@@ -670,7 +712,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/u6dRKJwZ/images/3eeba45a5139933d338cb1b3d93ba341693f9ed8_350.webp",
         "https://cdn.modrinth.com/data/u6dRKJwZ/images/7e845f89fbd1cece7cbec9474c193d500d34e5d9_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "xaeros-world-map",
@@ -684,7 +727,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/NcUtCpym/354080f65407e49f486fcf9c4580e82c45ae63b8_96.webp",
       "url": "https://modrinth.com/mod/xaeros-world-map",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "natures-compass",
@@ -701,7 +745,8 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/fPetb5Kh/images/5040466f2a4552e12a317ee0030de06619b71c46_350.webp",
         "https://cdn.modrinth.com/data/fPetb5Kh/images/70122d266aaf4bd17bda6326187c962e910d938f_350.webp"
-      ]
+      ],
+      "source": "modrinth"
     },
     {
       "slug": "corpse",
@@ -715,7 +760,8 @@ window.PACK_DATA = {
       ],
       "icon": "https://cdn.modrinth.com/data/WrpuIfhw/032925a79197e9e23be2c6a07d994b17e3363912.png",
       "url": "https://modrinth.com/mod/corpse",
-      "gallery": []
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "sodium",
@@ -732,7 +778,264 @@ window.PACK_DATA = {
       "gallery": [
         "https://cdn.modrinth.com/data/AANobbMI/images/d84313e6f57dc9e7896961dbd2dfc2689d482758_350.webp",
         "https://cdn.modrinth.com/data/AANobbMI/images/6b0e58705156ba67a6d97a74b9f9ac05da69f502_350.webp"
-      ]
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "createaddition",
+      "name": "Create Crafts & Additions",
+      "category": "addons",
+      "tag": "Аддон Create",
+      "short": "Электромоторы, генераторы, провода и конвертация энергии FE <-> вращение Create.",
+      "details": "Связывает Create со всей остальной техносборкой: можешь крутить заводы Create от реактора Powah или, наоборот, вырабатывать электричество с парового двигателя Create.",
+      "tips": [
+        "Tesla Coil заряжает инструменты и предметы прямо на конвейере."
+      ],
+      "icon": "https://cdn.modrinth.com/data/kU1G12Nn/d8d1ec226747a800ba175f70ad00a80f37047cb6_96.webp",
+      "url": "https://modrinth.com/mod/createaddition",
+      "gallery": [
+        "https://cdn.modrinth.com/data/kU1G12Nn/images/cf8302e146a4073891eb5355e1b11380a6a8098d.png"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "create-connected",
+      "name": "Create: Connected",
+      "category": "addons",
+      "tag": "Аддон Create",
+      "short": "Компактные коробки передач, катализаторы, сцепления и удобные блоки логистики для Create.",
+      "details": "Убирает громоздкие узлы из шестерёнок: шестисторонние коробки передач, свободные сцепления, копировальные рамы и встроенные катализаторы для вентиляторов.",
+      "tips": [
+        "Пустой катализатор + лава/вода/души заменяет открытые блоки перед вентиляторами."
+      ],
+      "icon": "https://cdn.modrinth.com/data/Vg5TIO6d/2e69151b9664c7f03f0568c5fdf1d44aa98db452_96.webp",
+      "url": "https://modrinth.com/mod/create-connected",
+      "gallery": [
+        "https://cdn.modrinth.com/data/Vg5TIO6d/images/53034ec88d1b4733bd2194b2d4c040c1a6dad829_350.webp",
+        "https://cdn.modrinth.com/data/Vg5TIO6d/images/bc3fb55952c3639e663cb99aef6a63498a1c3b6d_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "create-enchantment-industry",
+      "name": "Create: Enchantment Industry",
+      "category": "addons",
+      "tag": "Аддон Create",
+      "short": "Жидкий опыт, автоматическая печать зачарованных книг и гипер-зачарование выше лимита.",
+      "details": "Позволяет сливать опыт в резервуары Create, чинить инструменты струёй опыта, копировать книги на станке и поднимать уровень чар выше ванильного потолка.",
+      "tips": [
+        "Отлично работает в связке с Mob Crusher из Industrial Foregoing и Apothic Enchanting."
+      ],
+      "icon": "https://cdn.modrinth.com/data/JWGBpFUP/9571cd419c5eee9f2017f0b6f7cf6e81c665723b_96.webp",
+      "url": "https://modrinth.com/mod/create-enchantment-industry",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "create-jetpack",
+      "name": "Create Jetpack",
+      "category": "addons",
+      "tag": "Аддон Create",
+      "short": "Медный и незеритовый джетпаки на сжатом воздухе Create.",
+      "details": "Альтернатива электрическим ранцам: заправляется от обычного вращающегося вала Create, работает в слоте Curios и отлично смотрится в стиле инженера.",
+      "tips": [
+        "Незеритовый вариант не горит в лаве и держит вдвое больше воздуха."
+      ],
+      "icon": "https://cdn.modrinth.com/data/UbFnAd4l/bb045c85270cd6a59ec939530fc77343cae2f526_96.webp",
+      "url": "https://modrinth.com/mod/create-jetpack",
+      "gallery": [
+        "https://cdn.modrinth.com/data/UbFnAd4l/images/678edf40fd5dbe28e730cd5b040b7f0ce18507b2_350.webp",
+        "https://cdn.modrinth.com/data/UbFnAd4l/images/daf4117f4cfa94db372d5c1a00d1b5bd79837ad8_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "slice-and-dice",
+      "name": "Create: Slice & Dice",
+      "category": "addons",
+      "tag": "Аддон Create + FD",
+      "short": "Автоматическая нарезка и готовка блюд Farmer's Delight с помощью механизмов Create.",
+      "details": "Добавляет Slicer (авто-разделочная доска для ножей), разбрызгиватель для полива ферм и совместимость миксера Create с рецептами котелка Farmer's Delight.",
+      "tips": [
+        "Можно собрать полностью автоматическую кухню для ресторана MineColonies."
+      ],
+      "icon": "https://cdn.modrinth.com/data/GmjmRQ0A/d2d4a1a5cfc7f1ececf50dc977021c62654ccdc8_96.webp",
+      "url": "https://modrinth.com/mod/slice-and-dice",
+      "gallery": [
+        "https://cdn.modrinth.com/data/GmjmRQ0A/images/ee88d7e4b91a8d4313267b8912211add94c83911_350.webp",
+        "https://cdn.modrinth.com/data/GmjmRQ0A/images/45f14b42e1cf36f1e2ffa4c78c4e7c4a1f16d01d.png"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "create-new-age",
+      "name": "Create: New Age",
+      "category": "addons",
+      "tag": "Аддон Create",
+      "short": "Магниты, медные/золотые катушки, солнечный нагрев котлов и ядерный реактор в стиле Create.",
+      "details": "Добавляет полноценную генерацию электричества через вращение катушек в магнитном поле и мощный реактор на тории для паровых турбин.",
+      "tips": [
+        "Солнечные нагреватели удобно подогревают паровые двигатели без угля."
+      ],
+      "icon": "https://cdn.modrinth.com/data/FTeXqI9v/1ac4b41d0ddd54fd432fd61edfa70c2d66ccf4ae_96.webp",
+      "url": "https://modrinth.com/mod/create-new-age",
+      "gallery": [
+        "https://cdn.modrinth.com/data/FTeXqI9v/images/fdb82115c99a6e1c5af427b291b216f70202c24e_350.webp",
+        "https://cdn.modrinth.com/data/FTeXqI9v/images/488f5b7a2498bae49b93bbf5949da2c2cb18dadb_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "applied-energistics-2-wireless-terminals",
+      "name": "AE2 Wireless Terminals",
+      "category": "addons",
+      "tag": "Аддон AE2",
+      "short": "Беспроводные терминалы создания, шаблонов и универсальный терминал с доступом к МЭ-сети.",
+      "details": "Открывай свою МЭ-сеть с крафтом и автокрафтом прямо из инвентаря, не бегая к стене терминалов. Объединяет несколько беспроводных терминалов в один.",
+      "tips": [
+        "С квантовым мостом работает даже на огромном расстоянии и между измерениями."
+      ],
+      "icon": "https://cdn.modrinth.com/data/pNabrMMw/97a54d0cf4b9ba62a4a099ce8c9dc3cd82c6e61f.png",
+      "url": "https://modrinth.com/mod/applied-energistics-2-wireless-terminals",
+      "gallery": [
+        "https://cdn.modrinth.com/data/pNabrMMw/images/3ed059d970d35adbe7c80219bb10abbea94bc244.png",
+        "https://cdn.modrinth.com/data/pNabrMMw/images/0f6dbf6ffb7b1d225f762285b6cb86cf65a27036.png"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "applied-mekanistics",
+      "name": "Applied Mekanistics",
+      "category": "addons",
+      "tag": "Аддон AE2 + Mekanism",
+      "short": "Хранение и автокрафт газов, суспензий и химикатов Mekanism прямо внутри МЭ-сети AE2.",
+      "details": "Добавляет химические ячейки хранения и шины для AE2. Больше не нужно тянуть десятки труб под кислород, водород, этилен и серную кислоту.",
+      "tips": [
+        "Незаменим при строительстве линий 4x/5x переработки руд и реактора деления."
+      ],
+      "icon": "https://cdn.modrinth.com/data/IiATswDj/38b71a11019d607cd4dc129b4024ab5adbc2f8bd_96.webp",
+      "url": "https://modrinth.com/mod/applied-mekanistics",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "advancedae",
+      "name": "AdvancedAE",
+      "category": "addons",
+      "tag": "Аддон AE2",
+      "short": "Квантовый компьютер для мгновенного параллельного автокрафта и квантовая броня AE2.",
+      "details": "Решает главную проблему больших баз: квантовый мультиблок заменяет десятки обычных процессоров создания и крафтит сложнейшие заказы пачками одновременно.",
+      "tips": [
+        "Реакционная камера ускоряет производство флюиса и кристаллов."
+      ],
+      "icon": "https://cdn.modrinth.com/data/rxYaglEe/ebc7848f3387d43e65c84befff15cb8608f3d070.png",
+      "url": "https://modrinth.com/mod/advancedae",
+      "gallery": [
+        "https://cdn.modrinth.com/data/rxYaglEe/images/7c8ce905bfd402adfb57caf9debb16669691f0fa_350.webp",
+        "https://cdn.modrinth.com/data/rxYaglEe/images/7c76d649017d070d8032d988795627df6c962335_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "mekanism-additions",
+      "name": "Mekanism Additions",
+      "category": "addons",
+      "tag": "Аддон Mekanism",
+      "short": "Цветные пластиковые и светящиеся строительные блоки, обсидиановый TNT и мини-мобы.",
+      "details": "Официальное расширение Mekanism с большим выбором чистых индустриальных стройматериалов для заводов и лабораторий.",
+      "tips": [
+        "Светящиеся пластиковые панели отлично освещают техно-базу без факелов."
+      ],
+      "icon": "https://cdn.modrinth.com/data/a6F3uASn/ea185eb1300a64867f89101d4798e71a54ef6bed_96.webp",
+      "url": "https://modrinth.com/mod/mekanism-additions",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "mystical-agradditions",
+      "name": "Mystical Agradditions",
+      "category": "addons",
+      "tag": "Аддон Mystical",
+      "short": "6-й тир эссенции (Инсаниум), семена Звезды Незера и Яйца дракона, уголь из эссенции и паксели.",
+      "details": "Расширяет эндгейм Mystical Agriculture: позволяет выращивать Звёзды Незера и Драконьи яйца, а также крафтить мощные паксели всех тиров.",
+      "tips": [
+        "Инсаниумовый уголь горит в разы дольше обычного — удобно для генераторов."
+      ],
+      "icon": "https://cdn.modrinth.com/data/pl0jGXIx/f01fcb2bf148c812e0c53606b35229766b1a930e_96.webp",
+      "url": "https://modrinth.com/mod/mystical-agradditions",
+      "gallery": [
+        "https://cdn.modrinth.com/data/pl0jGXIx/images/822394fd0e4762ae6d7ca87db2cc1af3166ed4f6_350.webp",
+        "https://cdn.modrinth.com/data/pl0jGXIx/images/39fc094900b6a5fafde9be427191b3d276a5a0f5_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "industrial-foregoing-souls",
+      "name": "Industrial Foregoing: Souls",
+      "category": "addons",
+      "tag": "Аддон IF",
+      "short": "Лазер душ и Soul Surge — безумное ускорение любых механизмов за счёт душ Вардена.",
+      "details": "Ставишь Soul Laser Base над Варденом (не убивая его) и передаёшь энергию душ на блоки Soul Surge рядом с любыми станками, печами или фермами — они ускоряются в разы.",
+      "tips": [
+        "Работает почти со всеми механизмами сборки, включая Mekanism и Powah."
+      ],
+      "icon": "https://cdn.modrinth.com/data/R6YQjhwo/c6c951f048628cb3ccad9dba3fee942ec13173fa_96.webp",
+      "url": "https://modrinth.com/mod/industrial-foregoing-souls",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "my-nethers-delight",
+      "name": "My Nether's Delight",
+      "category": "addons",
+      "tag": "Аддон FD",
+      "short": "Кулинария Незера: плита из чёрного камня, блюда из хоглинов, страйдеров и острых перцев.",
+      "details": "Добавляет сытные адские блюда с полезными эффектами и новые ингредиенты для разнообразия меню в ресторане колонии.",
+      "tips": [
+        "Острые блюда дают приятные боевые баффы."
+      ],
+      "icon": "https://cdn.modrinth.com/data/O53VhQoZ/184e0171d3c0b308ea6e6abd766e60eaa22af652.png",
+      "url": "https://modrinth.com/mod/my-nethers-delight",
+      "gallery": [
+        "https://cdn.modrinth.com/data/O53VhQoZ/images/88eef371e4104a05179caeb8849d3899ec9dd6ff_350.webp",
+        "https://cdn.modrinth.com/data/O53VhQoZ/images/05d26bace3f48dd1a9e9b588edaad5b9c44a5489_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "ends-delight",
+      "name": "End's Delight",
+      "category": "addons",
+      "tag": "Аддон FD",
+      "short": "Кулинария Энда: десерты и блюда из хоруса, шалкеров и яиц дракона.",
+      "details": "Превращает ресурсы Края в топовую эндгейм-еду с высоким насыщением.",
+      "tips": [
+        "Нож из хоруса даёт удобный сбор ингредиентов в Энде."
+      ],
+      "icon": "https://cdn.modrinth.com/data/yHN0njMr/bc333fa34161b1e4d3c2e185210bb558aa1d480a.png",
+      "url": "https://modrinth.com/mod/ends-delight",
+      "gallery": [
+        "https://cdn.modrinth.com/data/yHN0njMr/images/37140addca707ce7157586c0e05f0c73def89a95_350.webp",
+        "https://cdn.modrinth.com/data/yHN0njMr/images/e1e0ddf14e8fb38d98e61d222ffbb4bccbfe6dd0_350.webp"
+      ],
+      "source": "modrinth"
+    },
+    {
+      "slug": "oceans-delight",
+      "name": "Ocean's Delight",
+      "category": "addons",
+      "tag": "Аддон FD",
+      "short": "Морская кухня: суши, супы из стражей, кальмары и блюда из рыбы.",
+      "details": "Даёт реальный смысл рыбалке и подводным походам — морские блюда отлично восстанавливают голод после Ultimine.",
+      "tips": [
+        "Разделывай рыбу ножом на разделочной доске для максимального выхода филе."
+      ],
+      "icon": "https://cdn.modrinth.com/data/DGiq4ZSW/949ba66d6fffb5a984fbb70e3ef4a51f15be3191.png",
+      "url": "https://modrinth.com/mod/oceans-delight",
+      "gallery": [
+        "https://cdn.modrinth.com/data/DGiq4ZSW/images/e759ab0f578cb83aac3a2e51d646a4aba2d85d4f.jpeg"
+      ],
+      "source": "modrinth"
     }
   ],
   "chapters": [
@@ -833,5 +1136,7 @@ window.PACK_DATA = {
       "name": "Carry On / Pipe Wrench",
       "note": "Пустыми руками — поднять сундук; ключом — настроить трубу Pipez"
     }
-  ]
+  ],
+  "version": "v1.1.0",
+  "totalJars": 110
 };

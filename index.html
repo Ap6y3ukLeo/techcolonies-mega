@@ -29,7 +29,7 @@
       </div>
       <div class="topbar-actions">
         <button class="btn-ghost" id="copyShareBtn" type="button">Скопировать ссылку другу</button>
-        <a class="btn-primary" id="topDownloadBtn" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.0.0/TechColonies-Mega-1.21.1-Prism.zip">
+        <a class="btn-primary" id="topDownloadBtn" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.1.0/TechColonies-Mega-1.21.1-Prism.zip">
           Скачать для Prism (.zip)
         </a>
       </div>
@@ -42,11 +42,11 @@
         <div class="spec-line">
           <span>NEOFORGE 1.21.1</span>
           <span class="sep">/</span>
-          <span>92 МОДА</span>
+          <span>110 МОДОВ</span>
           <span class="sep">/</span>
           <span>82 КВЕСТА RU</span>
           <span class="sep">/</span>
-          <span>211 МБ</span>
+          <span>239 МБ</span>
         </div>
         <h1>
           TechColonies <span class="accent-pulp">Mega</span>
@@ -56,15 +56,15 @@
         </p>
 
         <div class="hero-cta">
-          <a class="btn-primary btn-lg" id="heroDownloadBtn" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.0.0/TechColonies-Mega-1.21.1-Prism.zip">
+          <a class="btn-primary btn-lg" id="heroDownloadBtn" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.1.0/TechColonies-Mega-1.21.1-Prism.zip">
             Скачать сборку (.zip)
           </a>
-          <button class="btn-outline btn-lg" type="button" data-jump="install">
-            Инструкция для друга
+          <button class="btn-outline btn-lg" type="button" data-jump="editor">
+            Редактор сборки
           </button>
-          <a class="btn-ghost btn-lg" href="https://github.com/Ap6y3ukLeo/techcolonies-mega" target="_blank" rel="noopener">
-            GitHub
-          </a>
+          <button class="btn-ghost btn-lg" type="button" data-jump="install">
+            Инструкция другу
+          </button>
         </div>
       </div>
 
@@ -113,6 +113,9 @@
       <button class="tab" data-tab="keys" role="tab" aria-selected="false">
         <span class="tab-idx">04</span> Клавиши
       </button>
+      <button class="tab" data-tab="editor" role="tab" aria-selected="false">
+        <span class="tab-idx">05</span> Редактор сборки
+      </button>
     </nav>
 
     <!-- 01. MODS -->
@@ -125,6 +128,7 @@
           <button class="filter active" data-cat="all">Все</button>
           <button class="filter" data-cat="colony">Колония</button>
           <button class="filter" data-cat="tech">Индустрия и стройка</button>
+          <button class="filter" data-cat="addons">Аддоны</button>
           <button class="filter" data-cat="energy">Энергия и МЭ</button>
           <button class="filter" data-cat="gear">Движение, броня и чары</button>
           <button class="filter" data-cat="world">Биомы и еда</button>
@@ -146,11 +150,11 @@
         <div class="install-head">
           <div>
             <h2>Как поставить сборку в Prism Launcher за 2 минуты</h2>
-            <p class="muted">Скинь другу ссылку на этот сайт — внутри архива уже лежат все 92 мода, русский язык, шейдеры, бинд квестов на <code>J</code> и 82 квеста FTB Quests.</p>
+            <p class="muted">Скинь другу ссылку на этот сайт — внутри архива уже лежат все 110 модов (включая 15 аддонов), русский язык, шейдеры, бинд квестов на <code>J</code> и 82 квеста FTB Quests.</p>
           </div>
           <div class="install-actions">
-            <a class="btn-primary" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.0.0/TechColonies-Mega-1.21.1-Prism.zip">
-              Скачать TechColonies-Mega-1.21.1-Prism.zip (211 МБ)
+            <a class="btn-primary" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.1.0/TechColonies-Mega-1.21.1-Prism.zip">
+              Скачать TechColonies-Mega-1.21.1-Prism.zip (239 МБ)
             </a>
             <button class="btn-outline" id="copyGuideBtn" type="button">Скопировать текст инструкции для Telegram/Discord</button>
           </div>
@@ -193,6 +197,46 @@
       </div>
       <div class="keys-grid" id="keysList"></div>
     </section>
+
+    <!-- 05. MODPACK EDITOR -->
+    <section class="panel" id="panel-editor">
+      <div class="editor-shell">
+        <div class="editor-header">
+          <div>
+            <h2>Редактор сборки прямо в браузере</h2>
+            <p class="muted">Включай или отключай моды, добавляй любые новые моды с Modrinth (1.21.1 NeoForge), делись ссылкой на свою конфигурацию или сразу скачивай готовый <code>.mrpack</code> для Prism Launcher.</p>
+          </div>
+          <div class="editor-actions">
+            <button class="btn-primary" id="exportMrpackBtn" type="button">Скачать кастомный .mrpack</button>
+            <button class="btn-outline" id="shareConfigBtn" type="button">Ссылка на мою версию</button>
+            <button class="btn-ghost" id="resetEditorBtn" type="button">Сбросить</button>
+          </div>
+        </div>
+
+        <div class="editor-status hidden" id="editorStatus"></div>
+
+        <div class="editor-grid">
+          <div class="editor-col">
+            <h3 class="editor-col-title">Добавить мод с Modrinth (1.21.1 NeoForge)</h3>
+            <div class="mr-search-row">
+              <input id="mrSearchInput" type="search" placeholder="Например: PneumaticCraft, Supplementaries, Storage..." autocomplete="off" />
+              <button class="btn-outline" id="mrSearchBtn" type="button">Найти</button>
+            </div>
+            <div class="mr-results" id="mrResults">
+              <p class="muted small">Введи название мода и нажми «Найти» — поиск автоматически фильтрует только совместимые с 1.21.1 NeoForge моды.</p>
+            </div>
+          </div>
+
+          <div class="editor-col">
+            <div class="editor-col-head">
+              <h3 class="editor-col-title">Состав сборки (<span id="editorActiveCount">0</span> активно)</h3>
+              <span class="muted small" id="editorCustomSummary">Стандартная v1.1.0</span>
+            </div>
+            <div class="editor-list" id="editorModList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true">
@@ -204,12 +248,13 @@
     <div class="container footer-inner">
       <span>TechColonies Mega · Minecraft 1.21.1 NeoForge</span>
       <div class="footer-links">
-        <a href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/tag/v1.0.0" target="_blank" rel="noopener">Релиз v1.0.0</a>
+        <a href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/tag/v1.1.0" target="_blank" rel="noopener">Релиз v1.1.0</a>
         <a href="https://github.com/Ap6y3ukLeo" target="_blank" rel="noopener">github.com/Ap6y3ukLeo</a>
       </div>
     </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
   <script src="./data.js"></script>
   <script src="./app.js"></script>
 </body>
