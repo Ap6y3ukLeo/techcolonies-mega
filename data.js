@@ -1,5 +1,5 @@
 window.PACK_DATA = {
-  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.5.0/TechColonies-Mega-1.21.1-Prism.zip",
+  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.5.1/TechColonies-Mega-1.21.1-Prism.zip",
   "mods": [
     {
       "slug": "minecolonies",
@@ -1381,24 +1381,6 @@ window.PACK_DATA = {
       "source": "modrinth"
     },
     {
-      "slug": "oh-the-biomes-weve-gone",
-      "name": "Oh The Biomes We've Gone",
-      "category": "world",
-      "tag": "50+ биомов",
-      "short": "Более 50 красочных биомов, новых пород дерева и уникальных пейзажей для Верхнего мира, Незера и Энда.",
-      "details": "От красных каньонов и заснеженных хвойных лесов до цветущих рощ и багровых джунглей. Работает через TerraBlender вместе с Biomes O' Plenty и Regions Unexplored.",
-      "tips": [
-        "Используй Nature's Compass, чтобы быстро найти любимый биом под город."
-      ],
-      "icon": "https://cdn.modrinth.com/data/NTi7d3Xc/dd307fc5ac2b3da4f02104bfa0fe93f470108d82.png",
-      "url": "https://modrinth.com/mod/oh-the-biomes-weve-gone",
-      "gallery": [
-        "https://cdn.modrinth.com/data/NTi7d3Xc/images/594484edb455fd75b8f9ede74320292f5b174bdd_350.webp",
-        "https://cdn.modrinth.com/data/NTi7d3Xc/images/c31ed3fe80b680e47265dfc069369c84ce3a178c_350.webp"
-      ],
-      "source": "modrinth"
-    },
-    {
       "slug": "regions-unexplored",
       "name": "Regions Unexplored",
       "category": "world",
@@ -1600,6 +1582,6 @@ window.PACK_DATA = {
       "note": "Пустыми руками — поднять сундук; ключом — настроить трубу Pipez"
     }
   ],
-  "version": "v1.5.0",
-  "totalJars": 143
+  "version": "v1.5.1",
+  "totalJars": 140
 };
