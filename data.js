@@ -1,5 +1,5 @@
 window.PACK_DATA = {
-  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.7.0/TechColonies-Mega-1.21.1-Prism.zip",
+  "downloadUrl": "https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.8.0/TechColonies-Mega-1.21.1-Prism.zip",
   "mods": [
     {
       "slug": "arbuztech",
@@ -40,6 +40,96 @@ window.PACK_DATA = {
       "url": "https://github.com/Ap6y3ukLeo/techcolonies-mega",
       "gallery": [],
       "source": "curseforge"
+    },
+    {
+      "slug": "clientsort",
+      "name": "Client Sort",
+      "category": "qol",
+      "tag": "Сортировка сундуков",
+      "short": "Мгновенная сортировка инвентаря и любых сундуков/рюкзаков кнопкой или нажатием колёсика мыши (СКМ).",
+      "details": "Работает с обычными сундуками, Upgraded Iron Chests, Sophisticated Backpacks и бочками. Одним кликом раскладывает хаос по порядку и стакает одинаковые предметы.",
+      "tips": [
+        "Нажми СКМ или кнопку сортировки прямо в открытом сундуке."
+      ],
+      "icon": "",
+      "url": "https://modrinth.com/mod/clientsort",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "rechiseled",
+      "name": "Rechiseled (Chisel) + Fusion",
+      "category": "qol",
+      "tag": "Декор и Чизель",
+      "short": "Наследник легендарного Chisel: более 3 600 декоративных узоров камня, дерева, стекла и металлов с соединёнными текстурами.",
+      "details": "Крафти строительный Чизель, клади внутрь любой блок и выбирай нужный архитектурный стиль — от индустриальных плит для завода до уютных стен для колонии.",
+      "tips": [
+        "ПКМ Чизелем открывает удобный выбор всех узоров и их соединяющихся версий."
+      ],
+      "icon": "",
+      "url": "https://modrinth.com/mod/rechiseled",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "iron-furnaces",
+      "name": "Iron Furnaces",
+      "category": "tech",
+      "tag": "Турбо-печи",
+      "short": "Линейка печей от Медной до Незеритовой (ускорение до 10×) + аугменты Скорости, Топлива и Фабрики на FE.",
+      "details": "Каждая следующая печь плавит быстрее и поддерживает настройку сторон входа/выхода, а с аугментом Фабрики превращается в полноценную многослотовую электропечь на FE.",
+      "tips": [
+        "Незеритовая печь плавит целый стак за 16 секунд!"
+      ],
+      "icon": "",
+      "url": "https://modrinth.com/mod/iron-furnaces",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "upgraded-iron-chests",
+      "name": "Upgraded Iron Chests",
+      "category": "storage",
+      "tag": "Большие сундуки",
+      "short": "Железный, Золотой, Алмазный (108 слотов), Незеритовый сундуки и приватный Сейф-сундук.",
+      "details": "Огромная вместимость в одном блоке — идеально ставить над Арбузным карьером или на старте до постройки МЭ-сети AE2.",
+      "tips": [
+        "Safe Chest может открыть только игрок, который его поставил."
+      ],
+      "icon": "",
+      "url": "https://modrinth.com/mod/upgraded-iron-chests",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "dungeons-and-taverns",
+      "name": "Dungeons and Taverns + Explorify",
+      "category": "world",
+      "tag": "Данжи и структуры",
+      "short": "Атмосферные таверны, башни, руины и подземелья с лутом — аккуратно распределены по миру без спама на каждом шагу.",
+      "details": "Дополняет YUNG's Better Dungeons новыми интересными точками для исследования и приключений вместе с другом.",
+      "tips": [
+        "В тавернах часто попадаются карты сокровищ и полезные жители."
+      ],
+      "icon": "",
+      "url": "https://modrinth.com/mod/dungeons-and-taverns",
+      "gallery": [],
+      "source": "modrinth"
+    },
+    {
+      "slug": "simple-backups",
+      "name": "Simple Backups",
+      "category": "qol",
+      "tag": "Автобэкапы мира",
+      "short": "Автоматические резервные копии мира по расписанию в папку simplebackups/ — защита от любых сбоев.",
+      "details": "Регулярно сохраняет сжатые копии сохранения прямо во время игры, чтобы прогресс колонии и заводов никогда не пропал.",
+      "tips": [
+        "При желании сделать ручной бэкап можно командой /simplebackups backup start."
+      ],
+      "icon": "",
+      "url": "https://modrinth.com/mod/simple-backups",
+      "gallery": [],
+      "source": "modrinth"
     },
     {
       "slug": "minecolonies",
@@ -1664,7 +1754,7 @@ window.PACK_DATA = {
     {
       "key": "J",
       "name": "Книга квестов (FTB Quests)",
-      "note": "298 квестов в 18 главах на русском — бинд уже настроен"
+      "note": "372 подробных квестов (стиль ATM10) в 18 главах на русском"
     },
     {
       "key": "~ (Ё)",
@@ -1702,6 +1792,6 @@ window.PACK_DATA = {
       "note": "Пустыми руками — поднять сундук; ключом — настроить трубу Pipez"
     }
   ],
-  "version": "v1.7.0",
-  "totalJars": 146
+  "version": "v1.8.0",
+  "totalJars": 154
 };
