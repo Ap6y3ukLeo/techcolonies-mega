@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TechColonies Mega 1.21.1 — Ap6y3ukLeo</title>
+  <title>TechColonies Mega 2.0 «Арбузная Эпоха» — Ap6y3ukLeo</title>
   <meta name="description" content="Техносборка Minecraft 1.21.1 NeoForge от Ap6y3ukLeo: авторский техно-мод ArbuzTech, MineColonies, Create 6, Mekanism, Industrial Upgrade, AE2, Powah, Ad Astra и 488 квестов на русском." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,7 +29,7 @@
       </div>
       <div class="topbar-actions">
         <button class="btn-ghost" id="copyShareBtn" type="button">Скопировать ссылку другу</button>
-        <a class="btn-primary" id="topDownloadBtn" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.8.0/TechColonies-Mega-1.21.1-Prism.zip">
+        <a class="btn-primary" id="topDownloadBtn" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v2.0.0/TechColonies-Mega-2.0.0-Prism.zip">
           Скачать для Prism (.zip)
         </a>
       </div>
@@ -42,21 +42,19 @@
         <div class="spec-line">
           <span>NEOFORGE 1.21.1</span>
           <span class="sep">/</span>
-          <span>160 МОДОВ</span>
+          <span>203 МОДА</span>
           <span class="sep">/</span>
-          <span>488 КВЕСТОВ RU</span>
+          <span>1 125 КВЕСТОВ RU</span>
           <span class="sep">/</span>
-          <span>v1.8.0</span>
+          <span>v2.0.0 «АРБУЗНАЯ ЭПОХА»</span>
         </div>
         <h1>
           TechColonies <span class="accent-pulp">Mega</span>
         </h1>
-        <p class="lead">
-          Большая техносборка с собственным арбузным техно-модом <strong>ArbuzTech</strong> (11 машин, 3D-лазерный карьер, 3D-катана, летающая броня и Арбузный Мимик), живым городом <strong>MineColonies</strong>, заводами Create 6, Mekanism, Industrial Upgrade, AE2, Powah, космосом Ad Astra и 488 авторскими квестами на русском. Без жёсткой магии, с упором на автоматизацию и удобство.
-        </p>
+        <p class="lead">Глобальное обновление <strong>v2.0 «Арбузная Эпоха»</strong>: <strong>203 мода</strong>, <strong>1 125 авторских квестов</strong> на русском, единая прогрессия <strong>7 Эпох</strong> (Expert-lite на KubeJS), <strong>25+ боссов</strong> (Cataclysm, Aether, Otherside, Mowzie's, Арбузный Титан Тира 5), <strong>ArbuzTech 4.0</strong>, экономика с контрактами и 6 лутбоксами — и настоящий кросс-модовый финал <strong>10 Ядер → Арбузная Звезда</strong>!</p>
 
         <div class="hero-cta">
-          <a class="btn-primary btn-lg" id="heroDownloadBtn" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.8.0/TechColonies-Mega-1.21.1-Prism.zip">
+          <a class="btn-primary btn-lg" id="heroDownloadBtn" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v2.0.0/TechColonies-Mega-2.0.0-Prism.zip">
             Скачать сборку (.zip)
           </a>
           <button class="btn-outline btn-lg" type="button" data-jump="editor">
@@ -104,17 +102,20 @@
       <button class="tab active" data-tab="mods" role="tab" aria-selected="true">
         <span class="tab-idx">01</span> Моды сборки <span class="tab-badge" id="modsCount">0</span>
       </button>
+      <button class="tab" data-tab="epochs" role="tab" aria-selected="false">
+        <span class="tab-idx">02</span> 7 Эпох и Боссы
+      </button>
       <button class="tab" data-tab="install" role="tab" aria-selected="false">
-        <span class="tab-idx">02</span> Установка другу (Prism)
+        <span class="tab-idx">03</span> Установка другу (Prism)
       </button>
       <button class="tab" data-tab="quests" role="tab" aria-selected="false">
-        <span class="tab-idx">03</span> 22 главы квестов
+        <span class="tab-idx">04</span> 38 глав квестов
       </button>
       <button class="tab" data-tab="keys" role="tab" aria-selected="false">
-        <span class="tab-idx">04</span> Клавиши
+        <span class="tab-idx">05</span> Клавиши
       </button>
       <button class="tab" data-tab="editor" role="tab" aria-selected="false">
-        <span class="tab-idx">05</span> Редактор сборки
+        <span class="tab-idx">06</span> Редактор сборки
       </button>
     </nav>
 
@@ -144,17 +145,57 @@
       </div>
     </section>
 
-    <!-- 02. INSTALL GUIDE FOR FRIEND -->
+
+    <!-- 02. 7 EPOCHS, BESTIARY & ARBUZ STAR -->
+    <section class="panel" id="panel-epochs">
+      <div class="section-head">
+        <h2>7 Эпох Арбуза — Единая Прогрессия v2.0</h2>
+        <p class="muted">Баланс Expert-lite: каждая эпоха завершается своим Ключом (KubeJS), который открывает механизмы следующей эры — без душного гринда.</p>
+      </div>
+      <div class="chapters-grid" style="margin-bottom:2.2rem">
+        <div class="step-card"><span class="step-num">ЭПОХА I</span><h3>Выживание</h3><p>Ключ: <strong>Арбузный компас</strong>. Открывает Механический пресс и Мешалку Create. Биомы, данжи, Ultimine, Waystones.</p></div>
+        <div class="step-card"><span class="step-num">ЭПОХА II</span><h3>Механика</h3><p>Ключ: <strong>Кинетический механизм</strong> (Sequenced Assembly). Открывает Powah, Immersive Engineering и ArbuzTech.</p></div>
+        <div class="step-card"><span class="step-num">ЭПОХА III</span><h3>Электрификация</h3><p>Ключ: <strong>Арбузная катушка</strong>. Открывает Mekanism, AE2, Industrial Foregoing и Oritech.</p></div>
+        <div class="step-card"><span class="step-num">ЭПОХА IV</span><h3>Индустрия</h3><p>Ключ: <strong>Индустриальная плата</strong>. Открывает Ad Astra, Occultism, F&amp;A, Flux Networks и карьеры.</p></div>
+        <div class="step-card"><span class="step-num">ЭПОХА V</span><h3>Тайное знание</h3><p>Ключ: <strong>Печать Мистика</strong>. Открывает эндгейм-броню (MekaSuit, Tyr, ArbuzTech с полётом) и алтари финала.</p></div>
+        <div class="step-card"><span class="step-num">ЭПОХА VI</span><h3>Звёзды</h3><p>Ключ: <strong>Звёздный навигатор</strong>. Открывает термояд Mekanism, Квантовый компьютер AE2 и Квантовый реактор.</p></div>
+        <div class="step-card" style="grid-column: 1 / -1; border-color: rgba(52,211,153,0.45)"><span class="step-num">ЭПОХА VII · ФИНАЛ</span><h3>✦ Арбузная Звезда (10 Кросс-модовых Ядер) ✦</h3><p>Кинетическое (Create 5×5) · Энергетическое (Powah 5M FE) · Синтеза (Mekanism Антиматерия) · Логическое (AE2) · Колониальное (MineColonies) · Природное (MA + Bees) · Тайное (Occultism + F&amp;A + Iron's Spells) · Звёздное (Ad Astra) · Трофейное (Боссы) · Арбузное (ArbuzTech 4.0 Коллайдер). Всё собирается на столе 9×9 с настоящим Яйцом Дракона и заряжается на <strong>100 000 000 FE</strong> с Сердцем Арбузного Титана!</p></div>
+      </div>
+
+      <div class="section-head">
+        <h2>Бестиарий: 5 Тиров Боссов</h2>
+        <p class="muted">С каждого босса Тира 2+ гарантированно падают 1–3 Осколка трофея. Элитные боссы Тира 3–4 усилены по HP (×1.5).</p>
+      </div>
+      <div class="chapters-grid" style="margin-bottom:2.2rem">
+        <div class="step-card"><span class="step-num">ТИР 1</span><h3>Первые вызовы</h3><p>Elder Guardian, Ferrous Wroughtnaut (Mowzie's), Арбузный Мимик, ночные рыцари Born in Chaos.</p></div>
+        <div class="step-card"><span class="step-num">ТИР 2</span><h3>Осколки трофея</h3><p>Иссушитель, Netherite Monstrosity, Ender Golem, Umvuthi, Frostmaw, Король Мимиков, Lord Pumpkinhead.</p></div>
+        <div class="step-card"><span class="step-num">ТИР 3</span><h3>Повелители стихий</h3><p>Игнис, Харбингер, Ender Guardian (Cataclysm) + боссы Эфира: Слайдер, Королева Валькирий, Дух Солнца.</p></div>
+        <div class="step-card"><span class="step-num">ТИР 4</span><h3>Владыки Бездны</h3><p>Варден, Сталкер (Otherside), Левиафан, Древний Останок, Маледиктус, Сцилла, Мёртвый Король, Дракон Края.</p></div>
+        <div class="step-card" style="border-color: rgba(255,51,85,0.5)"><span class="step-num">ТИР 5 · АБСОЛЮТ</span><h3>Арбузный Титан (ArbuzTech 4.0)</h3><p>Призыв на Арбузном Алтаре (16× дважды сжатых арбузов + Квантовое ядро). 900 HP, 3 фазы боя (Рой Мимиков → Лазерный Шквал → Взрывная Ярость). Дропает <strong>Сердце Титана</strong>!</p></div>
+      </div>
+
+      <div class="section-head">
+        <h2>Changelog v2.0.0 «Арбузная Эпоха»</h2>
+        <p class="muted">Главные изменения относительно v1.8.0:</p>
+      </div>
+      <div class="step-card">
+        <p><strong>+43 новых мода (203 публичных):</strong> ModernFix, ImmediatelyFast, FastSuite, Spark, Chunky, Clumps, Neruina, KubeJS, Almost Unified, LootJS, Extended Crafting, Flux Networks, LaserIO, Building Gadgets 2, Mining Gadgets, Supplementaries + Amendments, JER, Immersive Engineering, Oritech, Productive Bees, Hostile Neural Networks, Mowzie's Mobs, L_Ender's Cataclysm, The Aether, Deeper and Darker, Apotheosis + Apothic Spawners, Born in Chaos, Iron's Spells 'n Spellbooks, Lightman's Currency, FancyMenu.</p>
+        <p style="margin-top:0.6rem"><strong>Квесты и экономика:</strong> 488 → <strong>1 125 квестов</strong> (38 глав, 8 групп), 6 таблиц лутбоксов, 20 повторяемых контрактов колонии на монеты, стартовый «Путеводитель по Эпохам» (Patchouli).</p>
+        <p style="margin-top:0.6rem"><strong>Авторские моды:</strong> ArbuzTech 4.0 (Коллайдер 5×5×5, Компрессор, апгрейды I–III, Король Мимиков, Арбузный Титан) и Арбуз-ИИ 1.3 (команда <code>/arbuz epoch</code>, реакции на боссов, Эфир, Otherside и Арбузную Звезду).</p>
+      </div>
+    </section>
+
+    <!-- 03. INSTALL GUIDE FOR FRIEND -->
     <section class="panel" id="panel-install">
       <div class="install-box">
         <div class="install-head">
           <div>
             <h2>Как поставить сборку в Prism Launcher за 2 минуты</h2>
-            <p class="muted">Скинь другу ссылку на этот сайт — внутри архива уже лежат все 145 модов (включая Industrial Upgrade + 3 аддона, космос Ad Astra, 3 Мира руд и 40+ аддонов), русский язык, шейдеры, бинд квестов на <code>J</code> и 273 квеста FTB Quests (17 глав + 9 эндгейм-испытаний).</p>
+            <p class="muted">Скинь другу ссылку на этот сайт — внутри архива уже лежат все 203 мода, KubeJS-прогрессия 7 Эпох, русский язык, шейдеры, бинд квестов на <code>J</code>, 6 лутбоксов и 1 125 квестов. <strong>Для v2.0 рекомендуем начать новый мир</strong> (ради Эфира, Otherside и новых структур) и прописать <code>/chunky radius 3000</code> → <code>/chunky start</code>.</p>
           </div>
           <div class="install-actions">
-            <a class="btn-primary" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v1.8.0/TechColonies-Mega-1.21.1-Prism.zip">
-              Скачать TechColonies-Mega-1.21.1-Prism.zip (v1.8.0)
+            <a class="btn-primary" href="https://github.com/Ap6y3ukLeo/techcolonies-mega/releases/download/v2.0.0/TechColonies-Mega-2.0.0-Prism.zip">
+              Скачать TechColonies-Mega-2.0.0-Prism.zip (v2.0.0)
             </a>
             <button class="btn-outline" id="copyGuideBtn" type="button">Скопировать текст инструкции для Telegram/Discord</button>
           </div>
@@ -164,7 +205,7 @@
           <li class="step-card">
             <span class="step-num">ШАГ 01</span>
             <h3>Скачай архив</h3>
-            <p>Нажми кнопку скачивания выше — получишь файл <code>TechColonies-Mega-1.21.1-Prism.zip</code>. Распаковывать его не нужно.</p>
+            <p>Нажми кнопку скачивания выше — получишь файл <code>TechColonies-Mega-2.0.0-Prism.zip</code>. Распаковывать его не нужно.</p>
           </li>
           <li class="step-card">
             <span class="step-num">ШАГ 02</span>
@@ -183,8 +224,8 @@
     <!-- 03. QUESTS -->
     <section class="panel" id="panel-quests">
       <div class="section-head">
-        <h2>17 глав FTB Quests на русском</h2>
-        <p class="muted">273 последовательных квеста, 492 задачи, 588 наград, Industrial Upgrade, 3 Мира руд, космическая программа Ad Astra и 9 финальных кросс-модовых испытаний. Книга открывается клавишей <code>J</code>.</p>
+        <h2>38 глав FTB Quests на русском (1 125 квестов)</h2>
+        <p class="muted">1 125 последовательных квестов в 38 главах (8 групп), 6 таблиц лутбоксов, 20 повторяемых контрактов колонии, бестиарий 5 тиров и финал с 10 Ядрами и Арбузной Звездой. Книга открывается клавишей <code>J</code>.</p>
       </div>
       <div class="chapters-grid" id="chaptersGrid"></div>
     </section>
@@ -230,7 +271,7 @@
           <div class="editor-col">
             <div class="editor-col-head">
               <h3 class="editor-col-title">Состав сборки (<span id="editorActiveCount">0</span> активно)</h3>
-              <span class="muted small" id="editorCustomSummary">Стандартная v1.1.0</span>
+              <span class="muted small" id="editorCustomSummary">Стандартная v2.0.0</span>
             </div>
             <div class="editor-list" id="editorModList"></div>
           </div>
