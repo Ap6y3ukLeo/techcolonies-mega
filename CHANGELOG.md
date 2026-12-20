@@ -39,3 +39,7 @@
 - **+11 аддонов (214 публичных модов):** `Oritech Things`, `Oritech Black Hole Dislocator`, `Immersive Petroleum`, `Immersive Technology` (+`Immersive Convergence`), `More Immersive Wires` (МЭ-провода AE2 по ЛЭП), `JEI Multiblocks`, `Immersive Posts`, `Engineer's Delight`, `AU: Immersive Engineering`, `Engineered Compatibility`.
 - **+19 квестов (1 144 квеста в 38 главах):** расширены главы Immersive Engineering (47 квестов) и Oritech (37 квестов).
 - **Стабильность ОЗУ:** в `instance.cfg` выставлены безопасные `4096–8192 МБ` + оптимизированный G1GC с возвратом памяти ОС и `simulationDistance: 8`.
+
+### Обновление v2.0.2 — Аддоны для Productive Bees
+- **+4 аддона для пчёл (218 публичных модов):** `Mystian Apiary` (многоблочные пасеки T1–T3 со встроенной центрифугой и МЭ-интерфейсом AE2), `Centrifuge Tiers: Reproduced` (центрифуги T1–T4), `Bee Visualizer` (3D-иконка пчелы на клетке), `Neo Bee Fix` (фикс ИИ пчёл).
+- **+8 квестов (1 152 квеста в 38 главах):** расширена глава «Пчёлы и Нейросети» (`11d_bees_data`, 38 квестов).

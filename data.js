@@ -72,8 +72,8 @@ window.PACK_DATA = {
       "name": "KubeJS + Almost Unified + LootJS",
       "category": "qol",
       "tag": "Ядро прогрессии 2.0",
-      "short": "Связывает все 214 модов в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
-      "details": "Связывает все 214 модов в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
+      "short": "Связывает все 218 модов в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
+      "details": "Связывает все 218 модов в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
       "tips": [],
       "icon": "",
       "url": "https://modrinth.com/mod/kubejs",
@@ -283,10 +283,64 @@ window.PACK_DATA = {
       "short": "Альтернатива фермам и шахтам в Эпохе IV: разведение ресурсных пчёл, генетика, электрические и горячие центрифуги, мёд и Драконья пыль для Природного Ядра.",
       "details": "Альтернатива фермам и шахтам в Эпохе IV: разведение ресурсных пчёл, генетика, электрические и горячие центрифуги, мёд и Драконья пыль для Природного Ядра.",
       "tips": [],
-      "icon": "",
+      "icon": "https://cdn.modrinth.com/data/jH6iiqkd/70163c28b8ec073ec3d539e5162238a376a5389f_96.webp",
       "url": "https://modrinth.com/mod/productivebees",
       "gallery": [],
       "source": "modrinth"
+    },
+    {
+      "slug": "mystian-apiary",
+      "name": "Mystian Apiary",
+      "category": "addons",
+      "tag": "Аддон Пчёл · Пасеки и AE2",
+      "short": "Многоблочные пасеки Tier 1–3 для Productive Bees со встроенной центрифугой и прямым МЭ-интерфейсом для AE2.",
+      "details": "Заменяет десятки шумных ульев одной компактной многоблочной пасекой (Контроллер + Bee Box + Flower Box + Storage) с апгрейдами до 3-го тира, встроенной переработкой сот и прямым подключением к МЭ-сети через ME Storage Interface.",
+      "tips": [
+        "Подключи ME Storage Interface прямо к кабелю AE2 — ресурсы пчёл будут сыпаться сразу в МЭ-хранилище."
+      ],
+      "url": "https://modrinth.com/mod/mystian-apiary",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/4YKkzsCe/2d3c33afde3404295c6852d7fa39c0d862f73e7e_96.webp"
+    },
+    {
+      "slug": "centrifuge-tiers-reproduced",
+      "name": "Centrifuge Tiers: Reproduced",
+      "category": "addons",
+      "tag": "Аддон Пчёл · Центрифуги T1–T4",
+      "short": "Многоблочные скоростные центрифуги 1–4 тиров для Productive Bees — перерабатывают блоки сот пачками без лагов.",
+      "details": "Незаменимый эндгейм-аддон для больших пчелиных ферм: вместо рядов обычных центрифуг строй многоблочную центрифугу от Tier 1 до Tier 4 и перемалывай тысячи блоков сот за секунды.",
+      "tips": [],
+      "url": "https://modrinth.com/mod/centrifuge-tiers-reproduced",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/kdj4UZE7/5398ac2c47855e590b7340b6f4e2aecf2426243a_96.webp"
+    },
+    {
+      "slug": "bee-visualizer",
+      "name": "Bee Visualizer",
+      "category": "addons",
+      "tag": "Аддон Пчёл · Удобство",
+      "short": "Показывает 3D-модель пчелы прямо поверх иконки клетки Bee Cage в инвентаре, сундуках и JEI.",
+      "details": "Больше не нужно наводить курсор на 20 одинаковых клеток — сразу видно, какая именно ресурсная пчела сидит внутри.",
+      "tips": [],
+      "url": "https://modrinth.com/mod/bee-visualizer",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/WtDempIQ/eba0b625c589c2f5c6d34351c475decd74eff050_96.webp"
+    },
+    {
+      "slug": "neo-bee-fix",
+      "name": "Neo Bee Fix",
+      "category": "qol",
+      "tag": "Фикс ИИ пчёл",
+      "short": "Исправляет ванильные баги ИИ пчёл в 1.21.1, чтобы пчёлы не застревали в стенах и не улетали от ульев.",
+      "details": "Лёгкий фикс поведения пчёл — пасеки и ульи работают стабильно, пчёлы не теряются на границе чанков и корректно возвращаются домой.",
+      "tips": [],
+      "url": "https://modrinth.com/mod/neo-bee-fix",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/DzSY371i/bbd07a8d1fbec132db80d6ccc43d32bad0135992_96.webp"
     },
     {
       "slug": "oritech",
@@ -2204,8 +2258,8 @@ window.PACK_DATA = {
     {
       "num": "11e",
       "title": "Пчёлы и Нейросети (Bees + HNN)",
-      "quests": 30,
-      "desc": "Productive Bees (генетика, центрифуги, Драконья пыль) + симуляция мобов и боссов HNN."
+      "quests": 38,
+      "desc": "Productive Bees (генетика, центрифуги T1–T4, многоблочные пасеки Mystian Apiary с МЭ-интерфейсом, Bee Visualizer) + симуляция мобов и боссов HNN."
     },
     {
       "num": "18",
@@ -2302,7 +2356,7 @@ window.PACK_DATA = {
     {
       "key": "J",
       "name": "Книга квестов (FTB Quests)",
-      "note": "1 144 авторских квестов в 38 главах (8 групп) на русском — бинд уже настроен"
+      "note": "1 152 авторских квестов в 38 главах (8 групп) на русском — бинд уже настроен"
     },
     {
       "key": "~ (Ё)",
@@ -2341,5 +2395,5 @@ window.PACK_DATA = {
     }
   ],
   "version": "v2.0.0",
-  "totalJars": 214
+  "totalJars": 218
 };
