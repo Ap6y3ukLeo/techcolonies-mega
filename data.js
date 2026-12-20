@@ -72,8 +72,8 @@ window.PACK_DATA = {
       "name": "KubeJS + Almost Unified + LootJS",
       "category": "qol",
       "tag": "Ядро прогрессии 2.0",
-      "short": "Связывает все 203 мода в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
-      "details": "Связывает все 203 мода в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
+      "short": "Связывает все 214 модов в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
+      "details": "Связывает все 214 модов в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
       "tips": [],
       "icon": "",
       "url": "https://modrinth.com/mod/kubejs",
@@ -296,7 +296,7 @@ window.PACK_DATA = {
       "short": "Современный техно-мод Эпохи IV с анимированными машинами, лазерами, Флюкситом, Атомной кузницей, Глубоким буром, Ускорителем частиц и экзоскелетом.",
       "details": "Современный техно-мод Эпохи IV с анимированными машинами, лазерами, Флюкситом, Атомной кузницей, Глубоким буром, Ускорителем частиц и экзоскелетом.",
       "tips": [],
-      "icon": "",
+      "icon": "https://cdn.modrinth.com/data/4sYI62kA/e032cbed64099e56c1d005ab7717325247b81f07_96.webp",
       "url": "https://modrinth.com/mod/oritech",
       "gallery": [],
       "source": "modrinth"
@@ -309,10 +309,135 @@ window.PACK_DATA = {
       "short": "Красивые стальные мультиблоки Эпох II–III: Коксовая и Доменная печи, Дуговая печь, Экскаватор жил, Дизельный генератор, ЛЭП и Садовый клош.",
       "details": "Красивые стальные мультиблоки Эпох II–III: Коксовая и Доменная печи, Дуговая печь, Экскаватор жил, Дизельный генератор, ЛЭП и Садовый клош.",
       "tips": [],
-      "icon": "",
+      "icon": "https://cdn.modrinth.com/data/tIm2nV03/icon.png",
       "url": "https://modrinth.com/mod/immersiveengineering",
       "gallery": [],
       "source": "modrinth"
+    },
+    {
+      "slug": "oritech-things",
+      "name": "Oritech Things",
+      "category": "addons",
+      "tag": "Аддон Oritech",
+      "short": "Апгрейды машин Oritech от Tier 2 до Tier 9, межмерные дроны, магнитные поля для Ускорителя частиц и автостроитель каркасов Frame Placer.",
+      "details": "Главное расширение для Oritech: многоуровневые модули скорости, КПД, конденсаторов и переработки (до 9 тира), гибридные модули скорости+КПД, межмерная логистика дронами, датчики скорости и магнитные поля для компактного Ускорителя частиц.",
+      "tips": [
+        "Модуль Cross Dimensional на Дрон-порте позволяет возить руды дронами между измерениями и планетами."
+      ],
+      "url": "https://modrinth.com/mod/oritech-things",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/C7tBAibK/94eea3f01436d670bc7252259202d51603e7ec70_96.webp"
+    },
+    {
+      "slug": "oritech-black-hole-dislocator",
+      "name": "Oritech Black Hole Dislocator",
+      "category": "addons",
+      "tag": "Аддон Oritech",
+      "short": "Инструмент-страховка, позволяющий безопасно убрать и перенести Чёрную дыру Oritech с базы.",
+      "details": "Незаменимый утилитарный аддон для эндгейма Oritech: если Чёрная дыра появилась не в том месте, Дислокатор аккуратно демонтирует сингулярность без потери цеха.",
+      "tips": [],
+      "url": "https://modrinth.com/mod/oritech-black-hole-dislocator",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/xkyxx4cm/6ab372ead24ba630d2c4d1e478f4034a1bbca922_96.webp"
+    },
+    {
+      "slug": "immersivepetroleum",
+      "name": "Immersive Petroleum",
+      "category": "addons",
+      "tag": "Аддон IE · Нефтехимия",
+      "short": "Нефтяные месторождения, сейсморазведка, качалка Pumpjack, ректификационная башня, бензин/дизель, асфальт, моторный катер и проектор мультиблоков.",
+      "details": "Классическое расширение Immersive Engineering: ищи нефть сейсморазведчиком, качай её вышкой, перегоняй в башне на бензин, дизель, смазку и битум. Включает Автосмазчик (+25% скорости машин), скоростной асфальт для улиц колонии, моторную лодку с апгрейдами и Проектор голограмм мультиблоков.",
+      "tips": [
+        "Возьми Проектор (Projector) в самом начале IE — он рисует полупрозрачную схему любого мультиблока прямо в мире по слоям."
+      ],
+      "url": "https://modrinth.com/mod/immersivepetroleum",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/MOw5TN6u/dd6205ec07e4e5a5219f0b8fae9bff879d0cddae_96.webp"
+    },
+    {
+      "slug": "mct-immersive-technology",
+      "name": "Immersive Technology",
+      "category": "addons",
+      "tag": "Аддон IE · Турбины и Солнце",
+      "short": "Новые энергетические мультиблоки IE: Солнечная башня с отражателями, Паровая и Газовая турбины, Альтернатор, Градирня и Улучшенная коксовая печь.",
+      "details": "Мощное энергетическое расширение для Immersive Engineering (на базе библиотеки Immersive Convergence): вырабатывай пар от солнечных зеркал или котлов, крути турбины с альтернатором на тысячи FE/t и строй продвинутую индустриальную энергетику.",
+      "tips": [
+        "Солнечная башня с кольцом отражателей даёт пар днём без расхода угля и нефти."
+      ],
+      "url": "https://modrinth.com/mod/mct-immersive-technology",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/DvaEUke2/e5897798fe21d2728da0d186c7fefe178b834ee4.png"
+    },
+    {
+      "slug": "more-immersive-wires",
+      "name": "More Immersive Wires",
+      "category": "addons",
+      "tag": "Аддон IE × AE2",
+      "short": "Воздушные МЭ-провода AE2 (обычные и плотные на 32 канала) прямо по столбам и коннекторам Immersive Engineering.",
+      "details": "Позволяет тянуть каналы Applied Energistics 2 по промышленным ЛЭП Immersive Engineering — соединяй главный МЭ-склад с дальними цехами и колонией красивыми воздушными линиями.",
+      "tips": [
+        "Используй Dense ME Wire Coil и Dense Connector для передачи всех 32 каналов по одному проводу."
+      ],
+      "url": "https://modrinth.com/mod/more-immersive-wires",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/ekzqyEZL/af0a90696e36f97b21a37f39632609c21f07b63c.png"
+    },
+    {
+      "slug": "jei-multiblocks",
+      "name": "Just Enough Immersive Multiblocks",
+      "category": "addons",
+      "tag": "Аддон IE · JEI",
+      "short": "Показывает послойную сборку и список блоков всех мультиблоков Immersive Engineering и Petroleum прямо в JEI.",
+      "details": "Удобнейшее дополнение: больше не нужно постоянно перелистывать справочник инженера — все мультиблоки IE видны в JEI с точным списком материалов и слоями.",
+      "tips": [],
+      "url": "https://modrinth.com/mod/jei-multiblocks",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/ffLYPaWN/1537ae1a5c0b42f2cc13d4ed576c4b68bcdf452a_96.webp"
+    },
+    {
+      "slug": "immersiveposts",
+      "name": "Immersive Posts",
+      "category": "addons",
+      "tag": "Аддон IE · Опоры ЛЭП",
+      "short": "Выдвижные промышленные столбы ЛЭП из обработанного дерева, железа, стали, меди и сплавов для улиц колонии.",
+      "details": "Добавляет настраиваемые опоры и металлические заборы в стиле Immersive Engineering — идеально для прокладки силовых и МЭ-линий вдоль дорог MineColonies.",
+      "tips": [],
+      "url": "https://modrinth.com/mod/immersiveposts",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/UXrbgsTE/d09a5d07bb3ef4399d048bb55573065f2f40dc54_96.webp"
+    },
+    {
+      "slug": "engineers-delight",
+      "name": "Engineer's Delight",
+      "category": "addons",
+      "tag": "Аддон IE × Кулинария",
+      "short": "Интеграция Farmer's Delight и Immersive Engineering: стальной нож, арбузный сок, сидр и переработка урожая на машинах IE.",
+      "details": "Связывает кулинарию Farmer's Delight с Садовыми клошами, Прессом и Ферментером Immersive Engineering — перерабатывай арбузы, яблоки, помидоры и пшеницу в промышленных масштабах.",
+      "tips": [],
+      "url": "https://modrinth.com/mod/engineers-delight",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/4fb7lmRe/a437cbccc26b756634870e57d29442ca95be4969.png"
+    },
+    {
+      "slug": "almost-unified-ie",
+      "name": "AU: Immersive Engineering + Engineered Compat",
+      "category": "addons",
+      "tag": "Совместимость IE",
+      "short": "Полная унификация рецептов IE через Almost Unified и 1000+ кросс-модовых рецептов для Клошей, Дробителя и Дуговой печи.",
+      "details": "Объединяет два служебных моста: Almost Unified: IE убирает дубли слитков/пылей в машинах IE, а Engineered Compatibility добавляет поддержку культур Farmer's Delight, Occultism и Supplementaries в Садовых клошах и переработчиках.",
+      "tips": [],
+      "url": "https://modrinth.com/mod/almost-unified-ie",
+      "gallery": [],
+      "source": "modrinth",
+      "icon": "https://cdn.modrinth.com/data/hCyAnqqq/0fcd77b7960314562c7bddc60973c638d648dca7_96.webp"
     },
     {
       "slug": "occultism",
@@ -2025,8 +2150,8 @@ window.PACK_DATA = {
     {
       "num": "07b",
       "title": "Immersive Engineering: Мультиблоки",
-      "quests": 35,
-      "desc": "Коксовая, Доменная и Дуговая печи, ЛЭП, биодизель, Garden Cloche, Экскаватор и Арбузная катушка."
+      "quests": 47,
+      "desc": "Коксовая, Доменная и Дуговая печи, ЛЭП, МЭ-провода, Immersive Petroleum (нефть, катер, проектор), Immersive Technology (турбины, солнечная башня) и Арбузная катушка."
     },
     {
       "num": "08",
@@ -2067,8 +2192,8 @@ window.PACK_DATA = {
     {
       "num": "11c",
       "title": "Oritech: Мегамашины и Лазеры",
-      "quests": 30,
-      "desc": "Ядра 1–7, Биосталь, Флюксит, Атомная кузница, Глубокий бур, Ускоритель частиц и реактор."
+      "quests": 37,
+      "desc": "Ядра 1–7, Биосталь, Флюксит, Атомная кузница, Глубокий бур, Ускоритель частиц, Oritech Things (апгрейды Tier 2–9, межмерные дроны) и Дислокатор Чёрной дыры."
     },
     {
       "num": "11d",
@@ -2177,7 +2302,7 @@ window.PACK_DATA = {
     {
       "key": "J",
       "name": "Книга квестов (FTB Quests)",
-      "note": "1 125 авторских квестов в 38 главах (8 групп) на русском — бинд уже настроен"
+      "note": "1 144 авторских квестов в 38 главах (8 групп) на русском — бинд уже настроен"
     },
     {
       "key": "~ (Ё)",
@@ -2216,5 +2341,5 @@ window.PACK_DATA = {
     }
   ],
   "version": "v2.0.0",
-  "totalJars": 203
+  "totalJars": 214
 };

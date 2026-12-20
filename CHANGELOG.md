@@ -34,3 +34,8 @@
 - Исправлены сломанные рецепты (`createdeco:placard`, 3× `industrialupgrade`, `ad_astra_giselle_addon`) и 2 loot-модификатора `mynethersdelight`.
 - Оптимизированы веса биомов BOP, лимит форс-чанков FTB Chunks (25), G1GC 10 ГБ в Prism и `renderDistance=12` (решает проблему кика «Сервер закрыт»).
 - Валидация: `0 missing_item`, `0` битых зависимостей квестов, `0` ошибок в KubeJS ID.
+
+### Обновление v2.0.1 — Аддоны IE & Oritech + оптимизация ОЗУ
+- **+11 аддонов (214 публичных модов):** `Oritech Things`, `Oritech Black Hole Dislocator`, `Immersive Petroleum`, `Immersive Technology` (+`Immersive Convergence`), `More Immersive Wires` (МЭ-провода AE2 по ЛЭП), `JEI Multiblocks`, `Immersive Posts`, `Engineer's Delight`, `AU: Immersive Engineering`, `Engineered Compatibility`.
+- **+19 квестов (1 144 квеста в 38 главах):** расширены главы Immersive Engineering (47 квестов) и Oritech (37 квестов).
+- **Стабильность ОЗУ:** в `instance.cfg` выставлены безопасные `4096–8192 МБ` + оптимизированный G1GC с возвратом памяти ОС и `simulationDistance: 8`.
