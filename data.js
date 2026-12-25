@@ -72,8 +72,8 @@ window.PACK_DATA = {
       "name": "KubeJS + Almost Unified + LootJS",
       "category": "qol",
       "tag": "Ядро прогрессии 2.0",
-      "short": "Связывает все 218 модов в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
-      "details": "Связывает все 218 модов в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
+      "short": "Связывает все 219 модов в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
+      "details": "Связывает все 219 модов в 7 Эпох, унифицирует руды/слитки, исправляет сломанные рецепты и добавляет 10 Ядер и Арбузную Звезду.",
       "tips": [],
       "icon": "",
       "url": "https://modrinth.com/mod/kubejs",
@@ -1173,6 +1173,21 @@ window.PACK_DATA = {
         "https://cdn.modrinth.com/data/8oi3bsk5/images/4957da7c3da1386fb12b76001a2321be7b2ff9bc_350.webp"
       ],
       "source": "modrinth"
+    },
+    {
+      "slug": "sprezs-realistic-terrain-generator",
+      "name": "Sprez's Realistic Terrain Generator",
+      "category": "world",
+      "tag": "Континенты и эрозия",
+      "short": "Огромные реалистичные континенты (2–20 км) посреди океана с симуляцией эрозии, реками, озёрами, уникальными пещерами и 3 режимами поверхности.",
+      "details": "Отдельный настраиваемый тип мира: при создании выбери «Sprez's Realistic Terrain Generator» → «Настроить». Можно задать размер континентов (2–20 км), расстояние между ними, тип поверхности (блочная, плавная или только ванильные блоки), отключить ненужные материки и выбрать стартовый континент.",
+      "tips": [
+        "В меню создания мира переключи Тип мира на «Sprez's Realistic Terrain Generator» и нажми «Настроить», чтобы выбрать размер материков и стиль рельефа."
+      ],
+      "icon": "https://media.forgecdn.net/avatars/thumbnails/2276/587/256/256/639321763420139804.png",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sprezs-realistic-terrain-generator",
+      "gallery": [],
+      "source": "curseforge"
     },
     {
       "slug": "yungs-better-dungeons",
@@ -2395,5 +2410,5 @@ window.PACK_DATA = {
     }
   ],
   "version": "v2.0.0",
-  "totalJars": 218
+  "totalJars": 219
 };
